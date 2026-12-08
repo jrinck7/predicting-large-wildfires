@@ -160,7 +160,7 @@ cb.tick_params(length=1.5, pad=1)
 ax.text(32, 5.6, "Natural ignitions per km², 1992–2024", ha="center", va="top", fontsize=FS_SMALL)
 
 # ---------------------------------------------------------------- stage 2
-d = axes_mm(76, 62, 27, 36)
+d = axes_mm(76, 74, 27, 24)
 cls = list("ABCDEFG")
 ypos = np.arange(len(cls))[::-1]
 large = np.array([c >= THRESHOLD for c in cls])
@@ -182,23 +182,33 @@ d.set_ylabel("Final size class", fontsize=FS_SMALL, labelpad=1.5)
 for s in ("top", "right"):
     d.spines[s].set_visible(False)
 
-# 23 predictors, grouped by source; abbreviations are defined in the Figure 1 caption
-box(67.5, 19.5, 39, 30,
-    "23 predictors known at discovery\n"
-    "Fire record: day of year, hour,\n"
+# 37 predictors, grouped by source (count in parentheses); abbreviations are defined in the Figure 1 caption
+box(67.5, 13, 39, 49,
+    "37 predictors known at discovery\n"
+    "Fire record (7): day of year, hour,\n"
     "  location, fire year, land owner,\n"
     "  reporting agency\n"
-    "Maps: fuel group, Level II\n"
+    "Maps (3): fuel group, Level II\n"
     "  ecoregion, ignition density\n"
-    "gridMET, day before discovery:\n"
-    "  ERC and its local percentile,\n"
-    "  VPD, wind, humidity, temperature,\n"
-    "  100- and 1,000-h fuel moisture,\n"
-    "  drought (PDSI, SPI, EDDI)", size=FS_SMALL - 0.5, align="left")
-arrow(87, 53.5, 87, 49.5)
-box(68, 4, 38, 11, "Removed: fields recorded after\ndiscovery (for example,\ncontainment date and time)",
+    "gridMET, day before discovery (13):\n"
+    "  ERC and its local percentile, VPD,\n"
+    "  wind, humidity, temperature, 100-\n"
+    "  and 1,000-h fuel moisture, drought\n"
+    "  (PDSI, SPI, EDDI)\n"
+    "Suppression access (5): fire\n"
+    "  stations within 5, 10, 20 km;\n"
+    "  evacuation time; road density\n"
+    "  within 2 km\n"
+    "LANDFIRE terrain (6): elevation,\n"
+    "  slope, northness; 1 km ruggedness,\n"
+    "  topographic position, mean slope\n"
+    "Fire history, previous 10 years (3):\n"
+    "  large fires and large-fire share\n"
+    "  within 25 km; share of area burned", size=FS_SMALL - 0.8, align="left")
+arrow(87, 65.5, 87, 62)
+box(68, 1.5, 38, 9, "Removed: fields recorded after\ndiscovery (for example,\ncontainment date and time)",
     dashed=True, size=FS_SMALL)
-arrow(87, 19.5, 87, 15)
+arrow(87, 13, 87, 10.5)
 
 # ---------------------------------------------------------------- stage 3
 tl_y, tl_x0, tl_x1 = 92, 112, 142

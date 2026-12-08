@@ -2,9 +2,9 @@
 // 30 m cells within 2 km that hold a TIGER 2016 road. The road map is static, so every value is known at discovery.
 // Paste into the Earth Engine Code Editor. Input: the fires_for_gee table asset (code/pipeline/make_gee_points.py).
 // Output: 11 CSVs (roads_YYYY, three-year blocks) in Google Drive folder "gee_terrain"; download them into
-// data/gee_terrain/. Click Run on each task.
+// data/raw/gee_roads/. Click Run on each task.
 //
-// This is the roads half of code/experiments/gee_terrain_access.js, which produced data/gee_terrain/roads_*.csv.
+// This is the roads half of code/experiments/gee_terrain_access.js, which produced data/raw/gee_roads/roads_*.csv.
 // Its terrain half (SRTM) was replaced by LANDFIRE terrain (code/pipeline/landfire_terrain.py).
 // Statistics are computed only inside a 2 km buffer around each fire (a whole-tile version timed out).
 

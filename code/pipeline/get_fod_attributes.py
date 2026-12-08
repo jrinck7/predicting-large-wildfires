@@ -2,7 +2,7 @@
 only the columns that are known at discovery, for the 319,148 cleaned natural ignitions.
 
 Run from the repository root (my_work/Grad Project):  python code/pipeline/get_fod_attributes.py
-Output: data/fod_attributes/fod_attributes_selected.csv.gz (FOD_ID + candidate columns), 1992-2020 only
+Output: data/raw/fod_attributes/fod_attributes_selected.csv.gz (FOD_ID + candidate columns), 1992-2020 only
 (the dataset is built on FPA FOD 6th edition, which ends in 2020).
 
 Excluded on purpose:
@@ -33,8 +33,8 @@ KEEP = [
     "NPL", "GACC_PL",
 ]
 
-ours = set(pd.read_csv("data/fires_for_gee.csv", usecols=["FOD_ID"])["FOD_ID"])
-out_dir = os.path.join("data", "fod_attributes")
+ours = set(pd.read_csv("data/features/fires_for_gee.csv", usecols=["FOD_ID"])["FOD_ID"])
+out_dir = os.path.join("data", "raw", "fod_attributes")
 os.makedirs(out_dir, exist_ok=True)
 
 

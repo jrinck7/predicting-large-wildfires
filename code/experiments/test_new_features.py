@@ -1,10 +1,10 @@
 """Test candidate predictor groups against the current 23-predictor model.
 
 Groups (each scored only if its input file exists; already-scored groups are skipped on rerun):
-  Concurrent ignitions     data/concurrent_features.csv.gz        (code/experiments/concurrent_ignitions.py)
-  Terrain + remoteness     data/gee_terrain/terrain_*.csv         (code/experiments/gee_terrain_access.js)
-  FOD-Attributes groups    data/fod_attributes/fod_attributes_selected.csv.gz (code/pipeline/get_fod_attributes.py)
-  Post-ignition weather    data/gee_post_weather/post_weather_*.csv (code/unused/gee_post_ignition_weather.js)
+  Concurrent ignitions     data/experiments/concurrent_features.csv.gz        (code/experiments/concurrent_ignitions.py)
+  Terrain + remoteness     data/experiments/gee_srtm_terrain/terrain_*.csv         (code/experiments/gee_terrain_access.js)
+  FOD-Attributes groups    data/raw/fod_attributes/fod_attributes_selected.csv.gz (code/pipeline/get_fod_attributes.py)
+  Post-ignition weather    data/experiments/gee_post_weather/post_weather_*.csv (code/unused/gee_post_ignition_weather.js)
       -> NOT known at discovery: a "perfect forecast" upper bound, never part of the main model.
 
 Test: tuned LightGBM (Appendix Table A1 settings, no retuning), five-fold cross-validation on 1992-2014 with
@@ -12,7 +12,7 @@ folds grouped by Level III ecoregion, PR-AUC (average precision). A group is kep
 and wins in at least 4 of 5 folds (same rule as the gridMET features). Test years are not touched.
 
 Run from the repository root (my_work/Grad Project):  python code/experiments/test_new_features.py [--rescore]
-Writes data/new_feature_cv_results.csv and data/new_features.csv.gz (FOD_ID + all candidate columns).
+Writes data/results/new_feature_cv_results.csv and data/experiments/new_features.csv.gz (FOD_ID + all candidate columns).
 """
 import glob
 import os
@@ -29,10 +29,10 @@ from sklearn.preprocessing import OneHotEncoder, StandardScaler
 from scipy.spatial import cKDTree
 
 TEST_START = 2015
-RESULTS = "data/new_feature_cv_results.csv"
+RESULTS = "data/results/new_feature_cv_results.csv"
 
 # ---- Load the current feature table and join each candidate source ---------------------------
-df = pd.read_csv("data/feature_table.csv.gz")
+df = pd.read_csv("data/features/feature_table.csv.gz")
 base_num = ["DISCOVERY_DOY", "DISCOVERY_HOUR", "LATITUDE", "LONGITUDE", "FIRE_YEAR", "IGN_DENSITY",
             "erc", "vpd", "vs", "rmin", "tmmx", "fm100", "fm1000",
             "pdsi", "spi30d", "spi90d", "eddi30d", "eddi90d", "ERC_PCTL"]
@@ -59,24 +59,24 @@ def read_folder(pattern):
     return t.drop(columns=[c for c in t if c.startswith(("system:", ".geo"))])
 
 
-if os.path.exists("data/concurrent_features.csv.gz"):
-    c = pd.read_csv("data/concurrent_features.csv.gz")
+if os.path.exists("data/experiments/concurrent_features.csv.gz"):
+    c = pd.read_csv("data/experiments/concurrent_features.csv.gz")
     join(c)
     groups["Concurrent ignitions"] = [k for k in c if k != "FOD_ID"]
 
-t = read_folder("data/gee_terrain/terrain_*.csv")
+t = read_folder("data/experiments/gee_srtm_terrain/terrain_*.csv")
 if t is not None:
     t["TPI_1KM"] = t["ELEV"] - t["ELEV_MEAN_1KM"]                  # + ridge, - valley
     join(t.drop(columns="ELEV_MEAN_1KM"))
     groups["Terrain (slope, relief, TPI, northness, elevation)"] = ["ELEV", "SLOPE", "NORTHNESS", "RELIEF_1KM",
                                                                      "TPI_1KM", "SLOPE_MEAN_1KM"]
     groups["Human modification (GHM)"] = ["GHM"]
-r = read_folder("data/gee_terrain/roads_*.csv")
+r = read_folder("data/raw/gee_roads/roads_*.csv")
 if r is not None:
     join(r)
     groups["Remoteness (road density within 2 km)"] = ["ROAD_DENS_2KM"]
 
-FA = "data/fod_attributes/fod_attributes_selected.csv.gz"
+FA = "data/raw/fod_attributes/fod_attributes_selected.csv.gz"
 if os.path.exists(FA):
     a = pd.read_csv(FA)
     a = a.rename(columns={k: "FA_" + k.replace(".", "_").replace("-", "_") for k in a if k != "FOD_ID"})
@@ -118,7 +118,7 @@ if os.path.exists(FA):
         groups["FOD-Attr: terrain (LANDFIRE DEM)"] = fa("Elevation", "Slope", "TRI_1km", "TPI_1km")
         groups["FOD-Attr: human modification"] = fa("GHM")
 
-p = read_folder("data/gee_post_weather/post_weather_*.csv")
+p = read_folder("data/experiments/gee_post_weather/post_weather_*.csv")
 if p is not None:
     join(p)
     upper_bound["UPPER BOUND: post-ignition weather (days 0-3)"] = [k for k in p if k != "FOD_ID"]
@@ -189,5 +189,5 @@ if len(kept) > 1:
 res.to_csv(RESULTS, index=False)
 print(res.drop(columns=folds).round(4).to_string(index=False))
 
-df[["FOD_ID"] + cand].to_csv("data/new_features.csv.gz", index=False)
-print(f"Wrote {RESULTS} and data/new_features.csv.gz")
+df[["FOD_ID"] + cand].to_csv("data/experiments/new_features.csv.gz", index=False)
+print(f"Wrote {RESULTS} and data/experiments/new_features.csv.gz")

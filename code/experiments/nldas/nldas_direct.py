@@ -1,7 +1,7 @@
 """NLDAS-2 hourly weather at each fire, downloaded directly from NASA GES DISC (no Earth Engine).
 
 Replaces code/experiments/nldas/gee_nldas_hourly.js, which ran too slowly once the Earth Engine project hit its quota.
-Writes data/gee_nldas/nldas_YYYY.csv in the Earth Engine layout (FOD_ID, then <VAR>_<hh> as scaled integers)
+Writes data/experiments/gee_nldas/nldas_YYYY.csv in the Earth Engine layout (FOD_ID, then <VAR>_<hh> as scaled integers)
 with one more hour, hh = 00..51, which code/experiments/nldas/nldas_features.py reads.
 
 Source: NLDAS_FORA0125_H v2.0, one netCDF file per hour (about 1.9 MB), 1/8 degree, 1979-present:
@@ -37,7 +37,7 @@ BASE = "https://hydro1.gesdisc.eosdis.nasa.gov/data/NLDAS/NLDAS_FORA0125_H.2.0"
 NH = 52                                       # 51 hours + the file labeled at the latest possible cutoff
 VARS = ["T", "RH", "VPD", "WIND", "PR", "CAPE"]
 SCALE = np.array([10, 10, 100, 10, 100, 1], dtype=float)     # same scaled integers as the Earth Engine export
-OUT = os.path.join("data", "gee_nldas")
+OUT = os.path.join("data", "experiments", "gee_nldas")
 WORKERS = 16                                  # parallel downloads; lower if GES DISC returns errors
 
 session = requests.Session()                                  # reads ~/.netrc for the Earthdata redirect
@@ -137,7 +137,7 @@ def run_year(year, fires):
 
 
 if __name__ == "__main__":
-    fires = pd.read_csv(os.path.join("data", "fires_for_gee.csv"))   # FOD_ID, latitude, longitude, date, year
+    fires = pd.read_csv(os.path.join("data", "features", "fires_for_gee.csv"))   # FOD_ID, latitude, longitude, date, year
     args = sys.argv[1:] or ["2012"]
     years = range(1992, 2025) if args == ["all"] else [int(a) for a in args]
     for y in years:

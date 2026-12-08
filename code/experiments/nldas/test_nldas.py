@@ -9,12 +9,12 @@ discovery, cut at the start of the discovery hour so nothing after discovery is 
 10 of 319,148 fires sit on masked water or coastal NLDAS cells and stay missing (imputed with a flag).
 
 Sets (tuned LightGBM, Table A1 settings, no retuning; five-fold CV on 1992-2014, grouped by Level III ecoregion; PR-AUC):
-  A  base: 37 predictors (data/feature_table.csv.gz)
+  A  base: 37 predictors (data/features/feature_table.csv.gz)
   B  base + the 10 NLDAS predictors
 Keep rule (same as every other group): mean gain over A and at least 4 of 5 folds up.
 
 Run from the repository root (my_work/Grad Project):  python code/experiments/nldas/test_nldas.py
-Writes data/nldas_cv_results.csv.
+Writes data/results/nldas_cv_results.csv.
 """
 import numpy as np
 import pandas as pd
@@ -26,8 +26,8 @@ from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
 TEST_START = 2015
-ft = pd.read_csv("data/feature_table.csv.gz")
-nl = pd.read_csv("data/nldas_features.csv.gz")
+ft = pd.read_csv("data/features/feature_table.csv.gz")
+nl = pd.read_csv("data/experiments/nldas_features.csv.gz")
 nl_cols = [c for c in nl.columns if c != "FOD_ID"]
 df = ft.merge(nl, on="FOD_ID", how="left", validate="one_to_one")
 assert len(df) == len(ft)
@@ -74,6 +74,6 @@ res["gain"] = res["CV PR-AUC"] - res.loc[0, "CV PR-AUC"]
 res["fold_wins"] = (res[folds].to_numpy(float) > b).sum(axis=1).astype(float)
 res["passes_rule"] = ((res["gain"] > 0) & (res["fold_wins"] >= 4)).astype(object)
 res.loc[0, ["fold_wins", "passes_rule"]] = [np.nan, np.nan]   # the base is not compared with itself
-res.to_csv("data/nldas_cv_results.csv", index=False)
+res.to_csv("data/results/nldas_cv_results.csv", index=False)
 print("\n" + res.drop(columns=folds).round(4).to_string(index=False))
-print("Wrote data/nldas_cv_results.csv")
+print("Wrote data/results/nldas_cv_results.csv")

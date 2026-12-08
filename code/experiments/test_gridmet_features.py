@@ -10,7 +10,7 @@ on 1992-2014 with folds grouped by Level III ecoregion, scored by PR-AUC (averag
 No retuning, so the gain is from the features alone. Test years (2015-2024) are not touched.
 
 Run from the repository root (my_work/Grad Project):  python code/experiments/test_gridmet_features.py
-Writes data/gridmet_features.csv.gz (FOD_ID + new columns) for the notebook to join.
+Writes data/experiments/gridmet_features.csv.gz (FOD_ID + new columns) for the notebook to join.
 """
 import glob
 import os
@@ -27,16 +27,16 @@ from sklearn.preprocessing import OneHotEncoder, StandardScaler
 TEST_START = 2015
 
 # ---- Load and join -------------------------------------------------------------------------
-ft = pd.read_csv("data/feature_table.csv.gz")
+ft = pd.read_csv("data/features/feature_table.csv.gz")
 # The notebook's snapshot may already hold the gridMET columns; drop them so the join below is clean
 ft = ft.drop(columns=["erc", "vpd", "vs", "rmin", "tmmx", "fm100", "fm1000",
                       "pdsi", "spi30d", "spi90d", "eddi30d", "eddi90d"], errors="ignore")
-files = sorted(glob.glob("data/gee_gridmet/gridmet_*.csv"))
+files = sorted(glob.glob("data/raw/gee_gridmet/gridmet_*.csv"))
 print(f"{len(files)} yearly gridMET files")
 wx = pd.concat([pd.read_csv(f) for f in files], ignore_index=True)
 wx = wx.drop(columns=[c for c in wx.columns if c.startswith(("system:", ".geo"))], errors="ignore")
 p_cols = ["erc_p50", "erc_p80", "erc_p90", "erc_p95", "erc_p97"]
-PCT_FILE = "data/gee_gridmet/erc_percentiles_1992_2014.tif"
+PCT_FILE = "data/raw/gee_gridmet/erc_percentiles_1992_2014.tif"
 HAVE_PCT = os.path.exists(PCT_FILE)              # STEP 2 GeoTIFF; optional until it is downloaded
 if HAVE_PCT:
     # Sample the 5-band percentile GeoTIFF (lon/lat grid) at each fire's location.
@@ -125,10 +125,10 @@ for name, cols in sets.items():
     print(f"{name:40s} {s.mean():.4f} ± {s.std():.4f}", flush=True)
 
 res = pd.DataFrame(rows)
-if "--pct-only" in sys.argv and os.path.exists("data/gridmet_cv_results.csv"):
-    res = pd.concat([pd.read_csv("data/gridmet_cv_results.csv"), res], ignore_index=True)
-res.to_csv("data/gridmet_cv_results.csv", index=False)
+if "--pct-only" in sys.argv and os.path.exists("data/results/gridmet_cv_results.csv"):
+    res = pd.concat([pd.read_csv("data/results/gridmet_cv_results.csv"), res], ignore_index=True)
+res.to_csv("data/results/gridmet_cv_results.csv", index=False)
 print(res.round(4).to_string(index=False))
 
-df[["FOD_ID"] + wx_cols + drought_cols + ["ERC_PCTL"]].to_csv("data/gridmet_features.csv.gz", index=False)
-print("Wrote data/gridmet_features.csv.gz and data/gridmet_cv_results.csv")
+df[["FOD_ID"] + wx_cols + drought_cols + ["ERC_PCTL"]].to_csv("data/experiments/gridmet_features.csv.gz", index=False)
+print("Wrote data/experiments/gridmet_features.csv.gz and data/results/gridmet_cv_results.csv")

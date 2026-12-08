@@ -13,7 +13,7 @@ Features (prefix NL_ for NLDAS-2, E5_ for ERA5-Land; ERA5-Land has no CAPE):
   NL_PR_24H                                     rain in the 24 hours before discovery (mm)
 
 Run from the repository root (my_work/Grad Project):  python code/experiments/nldas/nldas_features.py [--source nldas|era5land] [--cv]
-Reads data/gee_<source>/<source>_YYYY.csv (whatever years are downloaded) and data/feature_table.csv.gz.
+Reads data/experiments/gee_<source>/<source>_YYYY.csv (whatever years are downloaded) and data/features/feature_table.csv.gz.
 Writes data/<source>_features.csv.gz. Also checks NLDAS against gridMET on the previous local day.
 --cv: quick ecoregion-blocked CV on the training years present (base 27 numeric + 4 categorical predictors,
 tuned LightGBM, no retuning), with and without the NLDAS features. Test years are never used.
@@ -72,7 +72,7 @@ print(f"Cutoff outside the stack: {bad.sum()} fires (dropped)")
 fires = fires[~bad]
 
 # ---- Hourly NLDAS values ------------------------------------------------------------------------
-files = sorted(glob.glob(f"data/gee_{SOURCE}/{SOURCE}_*.csv"))
+files = sorted(glob.glob(f"data/experiments/gee_{SOURCE}/{SOURCE}_*.csv"))
 if not files:
     sys.exit(f"No data/gee_{SOURCE}/{SOURCE}_YYYY.csv yet; run the matching Earth Engine script first")
 nl = pd.concat([pd.read_csv(f) for f in files], ignore_index=True).drop_duplicates("FOD_ID")
@@ -108,14 +108,14 @@ out[f"{PRE}_WIND_MAX_12H"] = window("WIND", d["idx"], 12).max(axis=1)
 if "CAPE" in A:
     out[f"{PRE}_CAPE_MAX_12H"] = window("CAPE", d["idx"], 12).max(axis=1)
 out[f"{PRE}_PR_24H"] = window("PR", d["idx"], 24).sum(axis=1)
-out.to_csv(f"data/{SOURCE}_features.csv.gz", index=False)
+out.to_csv(f"data/experiments/{SOURCE}_features.csv.gz", index=False)
 print(f"Wrote data/{SOURCE}_features.csv.gz")
 print(out.drop(columns="FOD_ID").describe().T.round(2).to_string())
 
 # ---- Check alignment against gridMET on the previous local day ---------------------------------
 # gridMET is built from NLDAS-2, so the previous local day's NLDAS extremes should track the
 # day-before gridMET values already in the model. A low r means a time-zone or unit error.
-ft = pd.read_csv("data/feature_table.csv.gz")
+ft = pd.read_csv("data/features/feature_table.csv.gz")
 chk = pd.DataFrame({"FOD_ID": d["FOD_ID"],
                     "T_MAX_PREV": window("T", d["idx_mid"], 24).max(axis=1),
                     "RH_MIN_PREV": window("RH", d["idx_mid"], 24).min(axis=1),

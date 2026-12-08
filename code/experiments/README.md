@@ -2,7 +2,7 @@
 
 Cross-validation tests behind Appendix Table A2 of the report. Each test scored a candidate group of predictors against the model of that time, using the tuned LightGBM settings, five-fold cross-validation on 1992–2014 fires grouped by Level III ecoregion, and PR-AUC. A group was kept only if the mean PR-AUC rose and at least four of five folds improved.
 
-These scripts are a record of how each decision was made. Each read `data/feature_table.csv.gz` as it was when the test ran, so rerunning one against the final 37-predictor table gives different numbers. Their results are committed in `data/*cv_results*.csv`.
+These scripts are a record of how each decision was made. Each read `data/features/feature_table.csv.gz` as it was when the test ran, so rerunning one against the final 37-predictor table gives different numbers. Their results are committed in `data/results/*cv_results*.csv`.
 
 | Script | Tested | Base | Outcome |
 |---|---|---|---|

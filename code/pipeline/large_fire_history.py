@@ -12,7 +12,7 @@ FPA FOD starts in 1992, so 1992 fires have no history (left missing; 1993-2001 h
 
 Build step split out of code/experiments/large_fire_history_test.py, which also ran the cross-validation test.
 Run from the repository root:  python code/pipeline/large_fire_history.py
-Reads data/fires_for_gee.csv (code/pipeline/make_gee_points.py). Writes data/large_fire_history_features.csv.gz.
+Reads data/features/fires_for_gee.csv (code/pipeline/make_gee_points.py). Writes data/features/large_fire_history_features.csv.gz.
 """
 import os
 
@@ -29,7 +29,7 @@ fod = pd.DataFrame(fod.drop(columns="geometry"))
 fod["large"] = fod["FIRE_SIZE"] >= 1000
 fod["natural"] = fod["NWCG_CAUSE_CLASSIFICATION"].eq("Natural")
 
-fires = pd.read_csv(os.path.join("data", "fires_for_gee.csv"), usecols=["FOD_ID", "year"])   # the 319,148 fires
+fires = pd.read_csv(os.path.join("data", "features", "fires_for_gee.csv"), usecols=["FOD_ID", "year"])   # the 319,148 fires
 fires = fires.merge(fod[["FOD_ID", "x", "y"]], on="FOD_ID", how="left", validate="one_to_one")
 assert fires["x"].notna().all()
 p0 = fod.loc[fod["natural"] & (fod["FIRE_YEAR"] < 2015), "large"].mean()    # overall rate, training years
@@ -51,5 +51,5 @@ for year in range(1993, 2025):
 
 fires["LFH_COUNT_25KM"], fires["LFH_RATE_25KM"] = count, rate
 fires[["FOD_ID", "LFH_COUNT_25KM", "LFH_RATE_25KM"]].to_csv(
-    os.path.join("data", "large_fire_history_features.csv.gz"), index=False)
-print("Wrote data/large_fire_history_features.csv.gz")
+    os.path.join("data", "features", "large_fire_history_features.csv.gz"), index=False)
+print("Wrote data/features/large_fire_history_features.csv.gz")

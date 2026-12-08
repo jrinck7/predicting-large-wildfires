@@ -37,17 +37,17 @@ export FIRE_DATA=/path/to/processed      # folder holding the processed inputs l
    - `fire_occurrence_7th_albers.gpkg`: all 2.66 million FPA FOD records in EPSG:5070, used for fire history
    - `natural_ignition_kde_5.1km_sigma.tif`: natural-ignition density surface
    - `../LF2020_FBFM40_CONUS/CSV_Data/LF2020_FBFM40.csv`: LANDFIRE fuel-model lookup table
-2. `python code/pipeline/make_gee_points.py` writes `data/fires_for_gee.csv`. Upload it to Earth Engine as the table asset `fires_for_gee`.
+2. `python code/pipeline/make_gee_points.py` writes `data/features/fires_for_gee.csv`. Upload it to Earth Engine as the table asset `fires_for_gee`.
 3. **Earth Engine** (paste each script into the Code Editor, edit the asset path, run the export tasks, and download the CSVs):
-   - `code/pipeline/gee_gridmet_extract.js` → `data/gee_gridmet/gridmet_*.csv`
-   - `code/pipeline/gee_erc_percentiles.js` → `data/gee_gridmet/erc_percentiles_1992_2014.tif`
-   - `code/pipeline/gee_roads.js` → `data/gee_terrain/roads_*.csv`
+   - `code/pipeline/gee_gridmet_extract.js` → `data/raw/gee_gridmet/gridmet_*.csv`
+   - `code/pipeline/gee_erc_percentiles.js` → `data/raw/gee_gridmet/erc_percentiles_1992_2014.tif`
+   - `code/pipeline/gee_roads.js` → `data/raw/gee_roads/roads_*.csv`
 4. **Local feature builds:**
    - `python code/pipeline/get_fod_attributes.py` downloads FPA FOD-Attributes from Zenodo (fire stations, evacuation time).
-   - Download the three LANDFIRE LF2020 topography rasters (Elev, SlpD, Asp) into `data/`, then `python code/pipeline/landfire_terrain.py data`.
-   - Download the MTBS burned-area perimeters into `data/mtbs/`, then `python code/pipeline/burn_history.py`.
+   - Download the three LANDFIRE LF2020 topography rasters (Elev, SlpD, Asp) into `data/raw/landfire_topo/`, then `python code/pipeline/landfire_terrain.py`.
+   - Download the MTBS burned-area perimeters into `data/raw/mtbs/`, then `python code/pipeline/burn_history.py`.
    - `python code/pipeline/large_fire_history.py`
-5. Run the notebook through the feature cell. It writes `data/feature_table.csv.gz`.
+5. Run the notebook through the feature cell. It writes `data/features/feature_table.csv.gz`.
 6. `python code/pipeline/gbm_random_search.py` reruns the hyperparameter search (Appendix Table A1). The notebook then fits the chosen setting and scores it once on the 2015–2024 test years.
 
 ## Data sources

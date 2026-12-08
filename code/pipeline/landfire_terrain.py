@@ -6,7 +6,7 @@ training and test years because of the data source.
 
 Inputs (LF 2020 = LF 2.2.0, released 2022-02-15; elevation from USGS 3DEP 1 arc-second, 30 m, CONUS):
   Elevation (Elev, m), Slope Degrees (SlpD), Aspect (Asp, degrees from true north, -1 = flat <= 2 degrees)
-  Unzip anywhere under TOPO_DIR (default: the first of data/landfire_topo, /data that holds them).
+  Unzip anywhere under TOPO_DIR (default: the first of data/raw/landfire_topo, /data that holds them).
   The script finds the .tif files by name (*Elev*, *SlpD*, *Asp*).
 
 Columns (same names and definitions as the Earth Engine version):
@@ -19,7 +19,7 @@ Columns (same names and definitions as the Earth Engine version):
 The 1 km neighborhood is every 30 m pixel whose center lies within 1,000 m of the fire.
 
 Run from the repository root (my_work/Grad Project):  python code/pipeline/landfire_terrain.py [TOPO_DIR]
-Writes data/landfire_terrain.csv.gz, then compares it with the Earth Engine values in data/gee_terrain/
+Writes data/features/landfire_terrain.csv.gz, then compares it with the Earth Engine values in data/experiments/gee_srtm_terrain/
 (1992-2003, SRTM 30 m) as a check.
 """
 import glob
@@ -38,7 +38,7 @@ RADIUS_M = 1000
 BLOCK = 2000                       # pixels per block side (60 km); each block is read once
 
 # ---- Find the three rasters ---------------------------------------------------------------------
-cands = [sys.argv[1]] if len(sys.argv) > 1 else ["data/landfire_topo", "/data"]
+cands = [sys.argv[1]] if len(sys.argv) > 1 else ["data/raw/landfire_topo", "/data"]
 
 
 def find(tag):
@@ -123,13 +123,13 @@ for n, ((br, bc), members) in enumerate(blocks):
 
 out = pd.DataFrame(vals, columns=cols)
 out.insert(0, "FOD_ID", fires["FOD_ID"].to_numpy())
-out.to_csv("data/landfire_terrain.csv.gz", index=False)
-print("Wrote data/landfire_terrain.csv.gz")
+out.to_csv("data/features/landfire_terrain.csv.gz", index=False)
+print("Wrote data/features/landfire_terrain.csv.gz")
 print("Missing share:\n" + out[cols].isna().mean().round(4).to_string())
 print(out[cols].describe().T.round(2).to_string())
 
 # ---- Check against the Earth Engine (SRTM) values for 1992-2003 ----------------------------------
-files = sorted(glob.glob("data/gee_terrain/terrain_*.csv"))
+files = sorted(glob.glob("data/experiments/gee_srtm_terrain/terrain_*.csv"))
 if files:
     gee = pd.concat([pd.read_csv(f) for f in files]).drop_duplicates("FOD_ID")
     m = out.merge(gee, on="FOD_ID", suffixes=("", "_gee"))

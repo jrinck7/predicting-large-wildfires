@@ -1,5 +1,5 @@
 """Add-one / drop-one evidence for the proposed FOD-Attributes predictors (stations, evacuation, terrain).
-Run from the repository root (my_work/Grad Project): python code/experiments/ablate_new_features.py  -> data/ablation_cv_results_v2.csv
+Run from the repository root (my_work/Grad Project): python code/experiments/ablate_new_features.py  -> data/results/ablation_cv_results_v2.csv
 """
 import sys; sys.argv=["x"]
 src=open("code/experiments/test_new_features.py").read()
@@ -15,7 +15,7 @@ runs={"+stations":st, "+evacuation":ev, "+terrain":te, "+GHM":gh, "Q (stations+e
 rows=[]
 for k,c in runs.items():
     s=cv_pr_auc(base_num+c); rows.append({"set":k,"mean":s.mean(),**{f"f{i+1}":v for i,v in enumerate(s)}}); print(k, round(s.mean(),4), s.round(4), flush=True)
-pd.DataFrame(rows).to_csv("data/ablation_cv_results_v2.csv",index=False)
+pd.DataFrame(rows).to_csv("data/results/ablation_cv_results_v2.csv",index=False)
 # univariate: large-fire rate by quintile, training years
 for c in ["FA_No_FireStation_10_0km","FA_Evacuation","FA_TRI_1km","FA_GHM"]:
     q=pd.qcut(train[c].rank(method="first"),5,labels=False)

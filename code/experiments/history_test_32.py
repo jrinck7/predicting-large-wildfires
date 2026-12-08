@@ -1,5 +1,5 @@
 """Large-fire history and burn history tested against the 32-predictor model (with road density).
-Run from the repository root (my_work/Grad Project) after burn_history_test.py and large_fire_history_test.py -> data/history_cv_results_32.csv
+Run from the repository root (my_work/Grad Project) after burn_history_test.py and large_fire_history_test.py -> data/results/history_cv_results_32.csv
 """
 import glob
 import numpy as np, pandas as pd
@@ -9,11 +9,11 @@ from sklearn.impute import SimpleImputer
 from sklearn.model_selection import GroupKFold, cross_val_score
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
-ft = pd.read_csv("data/feature_table.csv.gz")
-roads = pd.concat([pd.read_csv(f) for f in sorted(glob.glob("data/gee_terrain/roads_*.csv"))])[["FOD_ID","ROAD_DENS_2KM"]]
+ft = pd.read_csv("data/features/feature_table.csv.gz")
+roads = pd.concat([pd.read_csv(f) for f in sorted(glob.glob("data/raw/gee_roads/roads_*.csv"))])[["FOD_ID","ROAD_DENS_2KM"]]
 ft = ft.merge(roads, on="FOD_ID", how="left", validate="one_to_one")
-ft = ft.merge(pd.read_csv("data/burn_history_features.csv.gz", usecols=["FOD_ID","BURN_FRAC_10Y"]), on="FOD_ID", validate="one_to_one")
-ft = ft.merge(pd.read_csv("data/large_fire_history_features.csv.gz"), on="FOD_ID", validate="one_to_one")
+ft = ft.merge(pd.read_csv("data/features/burn_history_features.csv.gz", usecols=["FOD_ID","BURN_FRAC_10Y"]), on="FOD_ID", validate="one_to_one")
+ft = ft.merge(pd.read_csv("data/features/large_fire_history_features.csv.gz"), on="FOD_ID", validate="one_to_one")
 cat = ["FUEL_GROUP","OWNER_DESCR","NWCG_REPORTING_AGENCY","NA_L2CODE"]
 hist = ["LFH_COUNT_25KM","LFH_RATE_25KM","BURN_FRAC_10Y"]
 base = [c for c in ft if c not in cat + ["FOD_ID","US_L3CODE","LARGE"] + hist]
@@ -32,4 +32,4 @@ for k in ["+LFH","+burn","+both"]:
     print(f"{k} vs base32: {r[k].mean()-r['base32'].mean():+.4f}, folds {(r[k]>r['base32']).sum()}/5")
 print(f"LFH on top of burn: {r['+both'].mean()-r['+burn'].mean():+.4f}, folds {(r['+both']>r['+burn']).sum()}/5")
 print(f"burn on top of LFH: {r['+both'].mean()-r['+LFH'].mean():+.4f}, folds {(r['+both']>r['+LFH']).sum()}/5")
-pd.DataFrame({k: v for k, v in r.items()}).to_csv("data/history_cv_results_32.csv", index=False)
+pd.DataFrame({k: v for k, v in r.items()}).to_csv("data/results/history_cv_results_32.csv", index=False)

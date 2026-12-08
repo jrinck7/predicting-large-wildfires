@@ -4,7 +4,7 @@ simultaneous wildfire activity).
 
 Run from the repository root (my_work/Grad Project):  python code/experiments/concurrent_ignitions.py
 Input: $FIRE_DATA/fire_occurrence_7th_albers.gpkg (all 2,661,383 FPA FOD 7th-edition records, EPSG:5070)
-Output: data/concurrent_features.csv.gz with FOD_ID and
+Output: data/experiments/concurrent_features.csv.gz with FOD_ID and
   CONC_NAT_25KM   natural ignitions within 25 km, discovered 2 days before through the discovery day
   CONC_NAT_100KM  same, within 100 km
   CONC_ALL_100KM  fires of any cause within 100 km, same window
@@ -29,7 +29,7 @@ fod["day"] = pd.to_datetime(fod["DISCOVERY_DATE"]).dt.normalize()
 fod["natural"] = fod["NWCG_CAUSE_CLASSIFICATION"].eq("Natural")
 fod["conus"] = ~fod["STATE"].isin(["AK", "HI", "PR"])
 
-targets = fod[fod["FOD_ID"].isin(pd.read_csv("data/fires_for_gee.csv", usecols=["FOD_ID"])["FOD_ID"])]
+targets = fod[fod["FOD_ID"].isin(pd.read_csv("data/features/fires_for_gee.csv", usecols=["FOD_ID"])["FOD_ID"])]
 print(f"{len(fod):,} FPA FOD records; {len(targets):,} target ignitions", flush=True)
 
 by_day = {d: g for d, g in fod.groupby("day")}
@@ -49,5 +49,5 @@ for d, tg in targets.groupby("day"):
 
 conc = pd.concat(rows, ignore_index=True)
 assert len(conc) == len(targets) and (conc.drop(columns="FOD_ID") >= 0).all().all()
-conc.to_csv(os.path.join("data", "concurrent_features.csv.gz"), index=False)
+conc.to_csv(os.path.join("data", "experiments", "concurrent_features.csv.gz"), index=False)
 print(conc.describe().T.round(1).to_string())

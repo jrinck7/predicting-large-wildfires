@@ -14,7 +14,7 @@ Sets (tuned LightGBM, Table A1 settings, no retuning; five-fold CV grouped by Le
 Keep rule (same as every other group): mean gain over A and at least 4 of 5 folds up.
 
 Run from the repository root (my_work/Grad Project):  python code/experiments/test_landfire_terrain.py
-Writes data/landfire_terrain_cv_results.csv.
+Writes data/results/landfire_terrain_cv_results.csv.
 """
 import numpy as np
 import pandas as pd
@@ -26,8 +26,8 @@ from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
 TEST_START = 2015
-ft = pd.read_csv("data/feature_table.csv.gz")
-lf = pd.read_csv("data/landfire_terrain.csv.gz")
+ft = pd.read_csv("data/features/feature_table.csv.gz")
+lf = pd.read_csv("data/features/landfire_terrain.csv.gz")
 lf["TPI_1KM"] = lf["ELEV"] - lf["ELEV_MEAN_1KM"]
 lf_all = ["ELEV", "SLOPE", "NORTHNESS", "RELIEF_1KM", "TPI_1KM", "SLOPE_MEAN_1KM"]
 lf_1km = ["ELEV", "RELIEF_1KM", "TPI_1KM", "SLOPE_MEAN_1KM"]
@@ -96,6 +96,6 @@ res["fold_wins"] = (res[folds].to_numpy(float) > b).sum(axis=1)
 res["passes_rule"] = ((res["gain"] > 0) & (res["fold_wins"] >= 4)).astype(object)
 res["fold_wins"] = res["fold_wins"].astype(float)
 res.loc[0, ["fold_wins", "passes_rule"]] = [np.nan, np.nan]   # the base is not compared with itself
-res.to_csv("data/landfire_terrain_cv_results.csv", index=False)
+res.to_csv("data/results/landfire_terrain_cv_results.csv", index=False)
 print("\n" + res.drop(columns=folds).round(4).to_string(index=False))
-print("Wrote data/landfire_terrain_cv_results.csv")
+print("Wrote data/results/landfire_terrain_cv_results.csv")

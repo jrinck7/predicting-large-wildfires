@@ -1,6 +1,6 @@
 """Random hyperparameter search for gradient boosting (Appendix Table A1).
 
-Run from the repository root (my_work/Grad Project) after the notebook's feature cell has written data/feature_table.csv.gz:
+Run from the repository root (my_work/Grad Project) after the notebook's feature cell has written data/features/feature_table.csv.gz:
     python code/pipeline/gbm_random_search.py
 
 The predictors are read from that snapshot (every column except FOD_ID, the cross-validation group US_L3CODE
@@ -8,7 +8,7 @@ and the label LARGE), so the search always uses the notebook's current feature s
 60 random settings, scored by five-fold cross-validation on 1992-2014 with folds grouped by
 Level III ecoregion (PR-AUC = average precision). Test years (2015-2024) are not used here;
 the notebook evaluates the chosen setting on them once.
-Writes data/gbm_random_search.csv (all 60 settings) and prints the top 8 for Table A1.
+Writes data/results/gbm_random_search.csv (all 60 settings) and prints the top 8 for Table A1.
 """
 import time
 
@@ -23,7 +23,7 @@ from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
 TEST_START = 2015
-s = pd.read_csv("data/feature_table.csv.gz")
+s = pd.read_csv("data/features/feature_table.csv.gz")
 
 categorical_cols = ["FUEL_GROUP", "OWNER_DESCR", "NWCG_REPORTING_AGENCY", "NA_L2CODE"]
 not_predictors = ["FOD_ID", "US_L3CODE", "LARGE"]
@@ -62,7 +62,7 @@ search.fit(X_train, y_train, groups=groups_train)
 cv = pd.DataFrame(search.cv_results_)
 params = [c for c in cv if c.startswith("param_")]
 cv = cv.sort_values("mean_test_score", ascending=False)[params + ["mean_test_score", "std_test_score"]]
-cv.to_csv("data/gbm_random_search.csv", index=False)
+cv.to_csv("data/results/gbm_random_search.csv", index=False)
 print(cv.head(8).round(4).to_string(index=False))
 print(f"Best CV PR-AUC {search.best_score_:.4f} ± {cv['std_test_score'].iloc[0]:.4f}; "
       f"{(time.time() - t) / 60:.1f} min")

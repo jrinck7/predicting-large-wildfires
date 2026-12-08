@@ -1,6 +1,6 @@
 // NLDAS-2 hourly weather around each natural ignition, for the hour-before-discovery features.
 // Paste into the Earth Engine Code Editor. Input: the existing fires_for_gee table asset (no new upload).
-// Output: one CSV per year in Google Drive folder "gee_nldas". Download them to data/gee_nldas/ (same folder
+// Output: one CSV per year in Google Drive folder "gee_nldas". Download them to data/experiments/gee_nldas/ (same folder
 // and layout as code/experiments/nldas/nldas_direct.py; the two give the same values, so years from either can be mixed).
 //
 // Earth Engine only samples the hourly values. The cutoff at the discovery hour is applied in Python

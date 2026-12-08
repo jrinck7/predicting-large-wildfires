@@ -11,7 +11,7 @@ FPA FOD starts in 1992, so 1992 fires have no history (left missing; 1993-2001 h
                   smoothed toward the overall rate with a 20-ignition prior so sparse areas are not 0 or 1
 
 Scored like Appendix Table A2 (tuned LightGBM, five-fold ecoregion-blocked CV on 1992-2014, PR-AUC), alone
-and together with the burn-history predictor (data/burn_history_features.csv.gz, code/experiments/burn_history_test.py).
+and together with the burn-history predictor (data/features/burn_history_features.csv.gz, code/experiments/burn_history_test.py).
 Run from the repository root (my_work/Grad Project):  python code/experiments/large_fire_history_test.py
 """
 import os
@@ -35,7 +35,7 @@ fod = pd.DataFrame(fod.drop(columns="geometry"))
 fod["large"] = fod["FIRE_SIZE"] >= 1000
 fod["natural"] = fod["NWCG_CAUSE_CLASSIFICATION"].eq("Natural")
 
-ft = pd.read_csv("data/feature_table.csv.gz")
+ft = pd.read_csv("data/features/feature_table.csv.gz")
 ft = ft.merge(fod[["FOD_ID", "x", "y"]], on="FOD_ID", how="left", validate="one_to_one")
 assert ft["x"].notna().all()
 p0 = fod.loc[fod["natural"] & (fod["FIRE_YEAR"] < 2015), "large"].mean()    # overall rate, training years
@@ -56,9 +56,9 @@ for year in range(1993, 2025):
     print(year, int(m.sum()), len(past), flush=True)
 ft["LFH_COUNT_25KM"], ft["LFH_RATE_25KM"] = count, rate
 
-burn = pd.read_csv("data/burn_history_features.csv.gz", usecols=["FOD_ID", "BURN_FRAC_10Y"])
+burn = pd.read_csv("data/features/burn_history_features.csv.gz", usecols=["FOD_ID", "BURN_FRAC_10Y"])
 ft = ft.merge(burn, on="FOD_ID", how="left", validate="one_to_one")
-ft[["FOD_ID", "LFH_COUNT_25KM", "LFH_RATE_25KM"]].to_csv("data/large_fire_history_features.csv.gz", index=False)
+ft[["FOD_ID", "LFH_COUNT_25KM", "LFH_RATE_25KM"]].to_csv("data/features/large_fire_history_features.csv.gz", index=False)
 
 train = ft[ft["FIRE_YEAR"] < 2015].copy()
 train["NA_L2CODE"] = train["NA_L2CODE"].astype(str)
@@ -104,4 +104,4 @@ for name, s, ref, refname in [
 both = rows[-1]
 print(f"Large-fire history on top of burn history: {both['CV PR-AUC'] - burn_only.mean():+.4f}, "
       f"folds up {(np.array([both[f'f{i}'] for i in range(1, 6)]) > burn_only).sum()}/5")
-pd.DataFrame(rows).to_csv("data/large_fire_history_cv_results.csv", index=False)
+pd.DataFrame(rows).to_csv("data/results/large_fire_history_cv_results.csv", index=False)

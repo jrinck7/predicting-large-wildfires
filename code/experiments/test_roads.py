@@ -20,8 +20,8 @@ from sklearn.model_selection import GroupKFold, cross_val_score
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
-ft = pd.read_csv("data/feature_table.csv.gz")
-roads = pd.concat([pd.read_csv(f) for f in sorted(glob.glob("data/gee_terrain/roads_*.csv"))])
+ft = pd.read_csv("data/features/feature_table.csv.gz")
+roads = pd.concat([pd.read_csv(f) for f in sorted(glob.glob("data/raw/gee_roads/roads_*.csv"))])
 roads = roads.drop_duplicates("FOD_ID")
 df = ft.merge(roads, on="FOD_ID", how="left", validate="one_to_one")
 
@@ -66,5 +66,5 @@ gain = s1.mean() - s0.mean()
 print(f"Gain {gain:+.4f}, {wins} of 5 folds up -> {'KEEP' if gain > 0 and wins >= 4 else 'do not keep'}")
 pd.DataFrame({"Feature set": ["Base (31 predictors), 1992-2012", "+ ROAD_DENS_2KM"],
               "CV PR-AUC": [s0.mean(), s1.mean()], "sd": [s0.std(), s1.std()],
-              **{f"fold{k + 1}": [s0[k], s1[k]] for k in range(5)}}).to_csv("data/roads_cv_results.csv", index=False)
-print("Wrote data/roads_cv_results.csv")
+              **{f"fold{k + 1}": [s0[k], s1[k]] for k in range(5)}}).to_csv("data/results/roads_cv_results.csv", index=False)
+print("Wrote data/results/roads_cv_results.csv")

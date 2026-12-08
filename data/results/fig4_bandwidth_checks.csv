@@ -1,0 +1,631 @@
+check,variant,rep,candidate,loglik,brier
+1 real data,leave-one-out,0,fixed 3 km,-36877.0104222004,0.02102552227842073
+1 real data,leave-one-out,0,fixed 4 km,-33139.025401433915,0.02014770702219352
+1 real data,leave-one-out,0,fixed 5 km,-31052.370110554057,0.01964117223023266
+1 real data,leave-one-out,0,fixed 6 km,-29761.621108026753,0.019347501170013135
+1 real data,leave-one-out,0,fixed 7.5 km,-28627.58527120733,0.01912065829794925
+1 real data,leave-one-out,0,fixed 9 km,-27982.978666284467,0.019012719515652577
+1 real data,leave-one-out,0,fixed 11 km,-27535.284024833945,0.018954211004919907
+1 real data,leave-one-out,0,fixed 13 km,-27332.474733917148,0.018936458701007786
+1 real data,leave-one-out,0,fixed 15 km,-27255.055904994813,0.018938994753320035
+1 real data,leave-one-out,0,fixed 18 km,-27254.779461841244,0.018960628479361436
+1 real data,leave-one-out,0,fixed 22 km,-27320.14681739895,0.019002330936183087
+1 real data,leave-one-out,0,fixed 27 km,-27466.634843399144,0.019062249890203754
+1 real data,leave-one-out,0,fixed 33 km,-27667.663330229654,0.01913393743964864
+1 real data,leave-one-out,0,fixed 40 km,-27898.6515887535,0.019210498861389678
+1 real data,leave-one-out,0,adaptive K=40,-27917.7086444495,0.018927012497266665
+1 real data,leave-one-out,0,adaptive K=80,-27292.925311519848,0.018946009238617157
+1 real data,leave-one-out,0,adaptive K=120,-27153.605266690545,0.01897909466808518
+1 real data,leave-one-out,0,adaptive K=160,-27126.472680985775,0.019007758645459418
+1 real data,leave-one-out,0,adaptive K=240,-27171.6816638116,0.019052860460835985
+1 real data,leave-one-out,0,adaptive K=320,-27245.716259768808,0.019085139905151413
+1 real data,leave-one-out,0,adaptive K=480,-27388.29546861722,0.019126465800303825
+1 real data,same-day 100 km,0,fixed 3 km,-37829.80586718963,0.021249510073636797
+1 real data,same-day 100 km,0,fixed 4 km,-33987.85636578459,0.020339325647734555
+1 real data,same-day 100 km,0,fixed 5 km,-31825.56601418732,0.019798260272645828
+1 real data,same-day 100 km,0,fixed 6 km,-30442.419272397376,0.019476611578970612
+1 real data,same-day 100 km,0,fixed 7.5 km,-29205.85330724297,0.01922406798115022
+1 real data,same-day 100 km,0,fixed 9 km,-28489.367172108097,0.01910159763259832
+1 real data,same-day 100 km,0,fixed 11 km,-27966.147510488016,0.019032828572848305
+1 real data,same-day 100 km,0,fixed 13 km,-27697.03389295898,0.019005207200258244
+1 real data,same-day 100 km,0,fixed 15 km,-27570.764202726168,0.018999679484799938
+1 real data,same-day 100 km,0,fixed 18 km,-27513.715737030216,0.019011574665395374
+1 real data,same-day 100 km,0,fixed 22 km,-27522.403614081526,0.01904369446348002
+1 real data,same-day 100 km,0,fixed 27 km,-27626.03446786055,0.01909534034060241
+1 real data,same-day 100 km,0,fixed 33 km,-27795.4326686323,0.019160255491525856
+1 real data,same-day 100 km,0,fixed 40 km,-28002.49052321522,0.019231370061710325
+1 real data,same-day 100 km,0,adaptive K=40,-28307.690967645474,0.018998662008806653
+1 real data,same-day 100 km,0,adaptive K=80,-27592.562425393506,0.019001017376323596
+1 real data,same-day 100 km,0,adaptive K=120,-27410.664835358013,0.01902534619162898
+1 real data,same-day 100 km,0,adaptive K=160,-27354.32498823698,0.019048596149000674
+1 real data,same-day 100 km,0,adaptive K=240,-27365.171755126277,0.01908723328867952
+1 real data,same-day 100 km,0,adaptive K=320,-27420.152575617896,0.019115818196009136
+1 real data,same-day 100 km,0,adaptive K=480,-27540.00853393826,0.019153168637878817
+1 real data,buffer 5 km,0,fixed 3 km,-38285.612534219545,0.02163991782366379
+1 real data,buffer 5 km,0,fixed 4 km,-34242.54563721851,0.020522261484154234
+1 real data,buffer 5 km,0,fixed 5 km,-31973.42653213916,0.019913780561729426
+1 real data,buffer 5 km,0,fixed 6 km,-30556.922880582923,0.019572736144781167
+1 real data,buffer 5 km,0,fixed 7.5 km,-29234.27815419679,0.01928466712678912
+1 real data,buffer 5 km,0,fixed 9 km,-28454.571399269225,0.01914267328004829
+1 real data,buffer 5 km,0,fixed 11 km,-27901.943071165453,0.019051236993584856
+1 real data,buffer 5 km,0,fixed 13 km,-27632.73483421158,0.019016786154250863
+1 real data,buffer 5 km,0,fixed 15 km,-27501.919733816012,0.019005413397208397
+1 real data,buffer 5 km,0,fixed 18 km,-27448.08729868541,0.019012521876274818
+1 real data,buffer 5 km,0,fixed 22 km,-27469.142899856855,0.01904173398283988
+1 real data,buffer 5 km,0,fixed 27 km,-27582.893790412803,0.019092005894523922
+1 real data,buffer 5 km,0,fixed 33 km,-27759.457462850274,0.019156615541812354
+1 real data,buffer 5 km,0,fixed 40 km,-27972.496750144048,0.019227996439985764
+1 real data,buffer 5 km,0,adaptive K=40,-27811.608784753174,0.01898249723755364
+1 real data,buffer 5 km,0,adaptive K=80,-27390.370670079064,0.018997739085760714
+1 real data,buffer 5 km,0,adaptive K=120,-27294.902754456547,0.019023759590960667
+1 real data,buffer 5 km,0,adaptive K=160,-27281.581210902084,0.01904771716922889
+1 real data,buffer 5 km,0,adaptive K=240,-27328.00899233827,0.019086284868768986
+1 real data,buffer 5 km,0,adaptive K=320,-27393.2847368937,0.019114741145805088
+1 real data,buffer 5 km,0,adaptive K=480,-27517.198077618275,0.019151477569343656
+1 real data,buffer 10 km,0,fixed 3 km,-41622.70490033364,0.021983659016746628
+1 real data,buffer 10 km,0,fixed 4 km,-36191.42937881382,0.020818683950207143
+1 real data,buffer 10 km,0,fixed 5 km,-33520.64189573766,0.020224997690106074
+1 real data,buffer 10 km,0,fixed 6 km,-31740.160817028736,0.019830363402634905
+1 real data,buffer 10 km,0,fixed 7.5 km,-30122.57432394468,0.019511135482483177
+1 real data,buffer 10 km,0,fixed 9 km,-29172.797667932457,0.019334117116431654
+1 real data,buffer 10 km,0,fixed 11 km,-28497.664008652246,0.01921111004679908
+1 real data,buffer 10 km,0,fixed 13 km,-28120.103759594378,0.01914816351976339
+1 real data,buffer 10 km,0,fixed 15 km,-27932.26239949406,0.019127755386925294
+1 real data,buffer 10 km,0,fixed 18 km,-27800.53397466741,0.019105009836382445
+1 real data,buffer 10 km,0,fixed 22 km,-27756.25730682564,0.019115819903956492
+1 real data,buffer 10 km,0,fixed 27 km,-27816.609660995928,0.0191505601434866
+1 real data,buffer 10 km,0,fixed 33 km,-27950.438501023615,0.019202603117607107
+1 real data,buffer 10 km,0,fixed 40 km,-28127.786336991103,0.019264318301259704
+1 real data,buffer 10 km,0,adaptive K=40,-28004.242712350417,0.019094725395035473
+1 real data,buffer 10 km,0,adaptive K=80,-27732.14253247053,0.019095077141874122
+1 real data,buffer 10 km,0,adaptive K=120,-27669.669735474035,0.01911067433634743
+1 real data,buffer 10 km,0,adaptive K=160,-27659.149679824674,0.019127753405645837
+1 real data,buffer 10 km,0,adaptive K=240,-27683.56150806556,0.019156408950491255
+1 real data,buffer 10 km,0,adaptive K=320,-27723.10856363333,0.0191773639832038
+1 real data,buffer 10 km,0,adaptive K=480,-27800.11606803139,0.019204584127744777
+1 real data,buffer 25 km,0,fixed 3 km,-31549.835408882915,0.020743920576756565
+1 real data,buffer 25 km,0,fixed 4 km,-31708.99588306127,0.020138202122407224
+1 real data,buffer 25 km,0,fixed 5 km,-31782.60319531699,0.02105125795471969
+1 real data,buffer 25 km,0,fixed 6 km,-38774.63795287862,0.023475503594823397
+1 real data,buffer 25 km,0,fixed 7.5 km,-32778.884007178414,0.019923478364304355
+1 real data,buffer 25 km,0,fixed 9 km,-31072.763359491728,0.019664117323080512
+1 real data,buffer 25 km,0,fixed 11 km,-29953.672555597244,0.019482305615929275
+1 real data,buffer 25 km,0,fixed 13 km,-29364.81588025766,0.019378762823920037
+1 real data,buffer 25 km,0,fixed 15 km,-29026.522811113944,0.019324896759975438
+1 real data,buffer 25 km,0,fixed 18 km,-28733.912120664914,0.01929043077593199
+1 real data,buffer 25 km,0,fixed 22 km,-28542.330124830016,0.019280432113998294
+1 real data,buffer 25 km,0,fixed 27 km,-28473.755281259728,0.019293955815318366
+1 real data,buffer 25 km,0,fixed 33 km,-28496.200519685633,0.01932482057843981
+1 real data,buffer 25 km,0,fixed 40 km,-28583.492935637118,0.01936733590213473
+1 real data,buffer 25 km,0,adaptive K=40,-28584.08949032212,0.01925708525345949
+1 real data,buffer 25 km,0,adaptive K=80,-28462.547726647997,0.019266712817052643
+1 real data,buffer 25 km,0,adaptive K=120,-28422.982707331117,0.019279484222022924
+1 real data,buffer 25 km,0,adaptive K=160,-28410.607607053465,0.019290908814372846
+1 real data,buffer 25 km,0,adaptive K=240,-28413.426730245938,0.01930929183828652
+1 real data,buffer 25 km,0,adaptive K=320,-28426.665406719865,0.01932243145672109
+1 real data,buffer 25 km,0,adaptive K=480,-28457.16976128833,0.019338697588061997
+3 temporal holdout,"train 1992-2014, score 2015-2024",0,fixed 3 km,-13135.64457319044,0.032750095564597625
+3 temporal holdout,"train 1992-2014, score 2015-2024",0,fixed 4 km,-11658.569682516756,0.031437350311666
+3 temporal holdout,"train 1992-2014, score 2015-2024",0,fixed 5 km,-10824.081898612312,0.030543127923123026
+3 temporal holdout,"train 1992-2014, score 2015-2024",0,fixed 6 km,-10274.548532218229,0.02992686642356958
+3 temporal holdout,"train 1992-2014, score 2015-2024",0,fixed 7.5 km,-9680.94441377389,0.029259931284554373
+3 temporal holdout,"train 1992-2014, score 2015-2024",0,fixed 9 km,-9303.827166167968,0.028905855435924336
+3 temporal holdout,"train 1992-2014, score 2015-2024",0,fixed 11 km,-9000.060589057302,0.028626114910739662
+3 temporal holdout,"train 1992-2014, score 2015-2024",0,fixed 13 km,-8808.743551564688,0.028468721630325235
+3 temporal holdout,"train 1992-2014, score 2015-2024",0,fixed 15 km,-8678.454334188631,0.02836259087614406
+3 temporal holdout,"train 1992-2014, score 2015-2024",0,fixed 18 km,-8562.439820026604,0.028269781302176285
+3 temporal holdout,"train 1992-2014, score 2015-2024",0,fixed 22 km,-8477.918059452577,0.028208614610113522
+3 temporal holdout,"train 1992-2014, score 2015-2024",0,fixed 27 km,-8423.955025830146,0.02819574641720174
+3 temporal holdout,"train 1992-2014, score 2015-2024",0,fixed 33 km,-8407.089606319427,0.02820766930174739
+3 temporal holdout,"train 1992-2014, score 2015-2024",0,fixed 40 km,-8415.20363821425,0.028215306470485063
+3 temporal holdout,"train 1992-2014, score 2015-2024",0,adaptive K=40,-9176.887749393993,0.027990190996819465
+3 temporal holdout,"train 1992-2014, score 2015-2024",0,adaptive K=80,-8758.174216514693,0.027967870896832406
+3 temporal holdout,"train 1992-2014, score 2015-2024",0,adaptive K=120,-8581.952912767116,0.02798956903351968
+3 temporal holdout,"train 1992-2014, score 2015-2024",0,adaptive K=160,-8496.2309085037,0.02801536594321344
+3 temporal holdout,"train 1992-2014, score 2015-2024",0,adaptive K=240,-8430.62095411608,0.028062110689729344
+3 temporal holdout,"train 1992-2014, score 2015-2024",0,adaptive K=320,-8409.768426023315,0.02809508617764786
+3 temporal holdout,"train 1992-2014, score 2015-2024",0,adaptive K=480,-8406.657840232725,0.028139414243321486
+4 simulation A independent,oracle,1,fixed 3 km,-33869.91768595575,0.0027060510002432157
+4 simulation A independent,oracle,1,fixed 4 km,-30499.496152776243,0.0019576798714645615
+4 simulation A independent,oracle,1,fixed 5 km,-28336.42228002677,0.0015361604553992237
+4 simulation A independent,oracle,1,fixed 6 km,-26894.461065897987,0.0012787443687037319
+4 simulation A independent,oracle,1,fixed 7.5 km,-25498.2385589482,0.0010509742224396243
+4 simulation A independent,oracle,1,fixed 9 km,-24632.082142099658,0.0009221006753081514
+4 simulation A independent,oracle,1,fixed 11 km,-23949.376652478553,0.0008293590561402703
+4 simulation A independent,oracle,1,fixed 13 km,-23564.5408115061,0.0007840076621286125
+4 simulation A independent,oracle,1,fixed 15 km,-23347.238274619915,0.00076193383971918
+4 simulation A independent,oracle,1,fixed 18 km,-23181.362276458163,0.0007498026350859625
+4 simulation A independent,oracle,1,fixed 22 km,-23107.97689802613,0.0007513722551328853
+4 simulation A independent,oracle,1,fixed 27 km,-23116.22247984171,0.0007641137907941978
+4 simulation A independent,oracle,1,fixed 33 km,-23178.12471319364,0.0007844821482176661
+4 simulation A independent,oracle,1,fixed 40 km,-23270.381528152462,0.000809936831923
+4 simulation A independent,oracle,1,adaptive K=40,-24711.900232877255,0.0007765644246894606
+4 simulation A independent,oracle,1,adaptive K=80,-23685.917213235814,0.000737951554385301
+4 simulation A independent,oracle,1,adaptive K=120,-23342.56783121111,0.0007366917360081784
+4 simulation A independent,oracle,1,adaptive K=160,-23194.534317985344,0.0007411906889620582
+4 simulation A independent,oracle,1,adaptive K=240,-23086.312455967825,0.0007533212499429919
+4 simulation A independent,oracle,1,adaptive K=320,-23066.486992275575,0.0007646447058204679
+4 simulation A independent,oracle,1,adaptive K=480,-23087.211284087087,0.000780644526992232
+4 simulation A independent,leave-one-out,1,fixed 3 km,-34319.23478657077,0.017232688139628374
+4 simulation A independent,leave-one-out,1,fixed 4 km,-31004.105450634757,0.016453685821132564
+4 simulation A independent,leave-one-out,1,fixed 5 km,-28820.38746396568,0.016009813741998315
+4 simulation A independent,leave-one-out,1,fixed 6 km,-27293.348742970375,0.015722475463986384
+4 simulation A independent,leave-one-out,1,fixed 7.5 km,-25824.188624673225,0.015460603007075946
+4 simulation A independent,leave-one-out,1,fixed 9 km,-24883.92776613188,0.01530956082658822
+4 simulation A independent,leave-one-out,1,fixed 11 km,-24127.11634908347,0.015189326833393114
+4 simulation A independent,leave-one-out,1,fixed 13 km,-23685.4224664414,0.01512047265433319
+4 simulation A independent,leave-one-out,1,fixed 15 km,-23422.37301656421,0.015082121040823649
+4 simulation A independent,leave-one-out,1,fixed 18 km,-23218.37852248561,0.015055271985958749
+4 simulation A independent,leave-one-out,1,fixed 22 km,-23121.959682859262,0.015044726681842539
+4 simulation A independent,leave-one-out,1,fixed 27 km,-23114.32583520542,0.01504929410912012
+4 simulation A independent,leave-one-out,1,fixed 33 km,-23159.586889141698,0.015064735762624824
+4 simulation A independent,leave-one-out,1,fixed 40 km,-23240.594166544353,0.015087887760283449
+4 simulation A independent,leave-one-out,1,adaptive K=40,-24744.454436836626,0.015090637127407585
+4 simulation A independent,leave-one-out,1,adaptive K=80,-23794.967088429363,0.015032424409672
+4 simulation A independent,leave-one-out,1,adaptive K=120,-23438.809156200863,0.015022326017297553
+4 simulation A independent,leave-one-out,1,adaptive K=160,-23249.20384146581,0.015022408516243809
+4 simulation A independent,leave-one-out,1,adaptive K=240,-23095.385034580195,0.015030872688081256
+4 simulation A independent,leave-one-out,1,adaptive K=320,-23054.519437341212,0.0150415213387383
+4 simulation A independent,leave-one-out,1,adaptive K=480,-23062.02847304537,0.015057304414173293
+4 simulation A independent,same-day 100 km,1,fixed 3 km,-34649.67517025518,0.017293414335801543
+4 simulation A independent,same-day 100 km,1,fixed 4 km,-31249.447736853217,0.016495849871860323
+4 simulation A independent,same-day 100 km,1,fixed 5 km,-29025.807779305695,0.016048308213199847
+4 simulation A independent,same-day 100 km,1,fixed 6 km,-27446.43153832014,0.015754738081787765
+4 simulation A independent,same-day 100 km,1,fixed 7.5 km,-25938.919073544752,0.01548520165745732
+4 simulation A independent,same-day 100 km,1,fixed 9 km,-24976.068211368973,0.015332081260958414
+4 simulation A independent,same-day 100 km,1,fixed 11 km,-24197.737813642743,0.01520510818369922
+4 simulation A independent,same-day 100 km,1,fixed 13 km,-23744.26747317925,0.015133669434404081
+4 simulation A independent,same-day 100 km,1,fixed 15 km,-23472.749141066437,0.015093444199895759
+4 simulation A independent,same-day 100 km,1,fixed 18 km,-23260.8033149116,0.01506447345231766
+4 simulation A independent,same-day 100 km,1,fixed 22 km,-23156.79553894962,0.015051986888330279
+4 simulation A independent,same-day 100 km,1,fixed 27 km,-23142.97086025858,0.015055116372740238
+4 simulation A independent,same-day 100 km,1,fixed 33 km,-23182.99218619082,0.015069542149732391
+4 simulation A independent,same-day 100 km,1,fixed 40 km,-23260.655358837466,0.01509191130359787
+4 simulation A independent,same-day 100 km,1,adaptive K=40,-24809.05740437677,0.01510222037341621
+4 simulation A independent,same-day 100 km,1,adaptive K=80,-23849.5081644439,0.015042121714188303
+4 simulation A independent,same-day 100 km,1,adaptive K=120,-23485.386630309247,0.015030912642316284
+4 simulation A independent,same-day 100 km,1,adaptive K=160,-23289.72489928517,0.015030241716970885
+4 simulation A independent,same-day 100 km,1,adaptive K=240,-23130.195436818918,0.015037723341744242
+4 simulation A independent,same-day 100 km,1,adaptive K=320,-23086.03853938436,0.01504769761976962
+4 simulation A independent,same-day 100 km,1,adaptive K=480,-23089.68772712998,0.01506255453216764
+4 simulation A independent,buffer 10 km,1,fixed 3 km,-36857.95631980496,0.017810382774492504
+4 simulation A independent,buffer 10 km,1,fixed 4 km,-32327.111495990684,0.016809890976489338
+4 simulation A independent,buffer 10 km,1,fixed 5 km,-29701.046580927432,0.016252451566392156
+4 simulation A independent,buffer 10 km,1,fixed 6 km,-27892.00971905848,0.01588428997419822
+4 simulation A independent,buffer 10 km,1,fixed 7.5 km,-26204.424706560138,0.01556506209499113
+4 simulation A independent,buffer 10 km,1,fixed 9 km,-25183.081612848368,0.015381177885966284
+4 simulation A independent,buffer 10 km,1,fixed 11 km,-24367.976815796555,0.015238900889025051
+4 simulation A independent,buffer 10 km,1,fixed 13 km,-23889.096344372392,0.015157718411079343
+4 simulation A independent,buffer 10 km,1,fixed 15 km,-23597.032432185217,0.015112376100949778
+4 simulation A independent,buffer 10 km,1,fixed 18 km,-23367.32798777611,0.01508028974738282
+4 simulation A independent,buffer 10 km,1,fixed 22 km,-23252.801314978213,0.015066223494867052
+4 simulation A independent,buffer 10 km,1,fixed 27 km,-23227.74306740171,0.01506770221205129
+4 simulation A independent,buffer 10 km,1,fixed 33 km,-23257.52211825618,0.015080309025263224
+4 simulation A independent,buffer 10 km,1,fixed 40 km,-23325.393463443907,0.015100996061224479
+4 simulation A independent,buffer 10 km,1,adaptive K=40,-23915.879160461645,0.015067662357622575
+4 simulation A independent,buffer 10 km,1,adaptive K=80,-23480.850825563764,0.015045739809710098
+4 simulation A independent,buffer 10 km,1,adaptive K=120,-23308.39335390931,0.015043410571405461
+4 simulation A independent,buffer 10 km,1,adaptive K=160,-23227.930369641283,0.01504600019869362
+4 simulation A independent,buffer 10 km,1,adaptive K=240,-23169.24347733689,0.015054885733226454
+4 simulation A independent,buffer 10 km,1,adaptive K=320,-23160.296741304504,0.015064066811109614
+4 simulation A independent,buffer 10 km,1,adaptive K=480,-23179.15210953016,0.015076662155766904
+4 simulation A independent,oracle,2,fixed 3 km,-33913.42601537038,0.0026720817781687085
+4 simulation A independent,oracle,2,fixed 4 km,-30556.86609544215,0.001923502986959188
+4 simulation A independent,oracle,2,fixed 5 km,-28371.750921577615,0.001506769667078774
+4 simulation A independent,oracle,2,fixed 6 km,-26908.087089723766,0.0012546863184779598
+4 simulation A independent,oracle,2,fixed 7.5 km,-25494.780076317867,0.0010348599630712132
+4 simulation A independent,oracle,2,fixed 9 km,-24629.929840462304,0.0009117253311887616
+4 simulation A independent,oracle,2,fixed 11 km,-23954.82221138067,0.0008220075150833474
+4 simulation A independent,oracle,2,fixed 13 km,-23576.606936700795,0.0007762914453509232
+4 simulation A independent,oracle,2,fixed 15 km,-23356.430252519887,0.0007533508625346063
+4 simulation A independent,oracle,2,fixed 18 km,-23186.630474673428,0.0007411484841483645
+4 simulation A independent,oracle,2,fixed 22 km,-23109.817870220606,0.0007438004303555098
+4 simulation A independent,oracle,2,fixed 27 km,-23114.563476969146,0.0007587165952537574
+4 simulation A independent,oracle,2,fixed 33 km,-23174.892291581586,0.0007819160037544052
+4 simulation A independent,oracle,2,fixed 40 km,-23268.619622169877,0.0008097700555071525
+4 simulation A independent,oracle,2,adaptive K=40,-24750.360508977,0.0007778113235574705
+4 simulation A independent,oracle,2,adaptive K=80,-23716.19312881588,0.0007363932094997178
+4 simulation A independent,oracle,2,adaptive K=120,-23362.655422112144,0.0007339896596248465
+4 simulation A independent,oracle,2,adaptive K=160,-23205.6199302784,0.0007385123921832407
+4 simulation A independent,oracle,2,adaptive K=240,-23095.176967686515,0.0007521144030250361
+4 simulation A independent,oracle,2,adaptive K=320,-23072.81186111711,0.0007644997769199955
+4 simulation A independent,oracle,2,adaptive K=480,-23091.016510830457,0.0007811189072497276
+4 simulation A independent,leave-one-out,2,fixed 3 km,-34201.458579498256,0.01712528473803849
+4 simulation A independent,leave-one-out,2,fixed 4 km,-30727.830522971584,0.016307737062989967
+4 simulation A independent,leave-one-out,2,fixed 5 km,-28548.761252862296,0.015837474379970365
+4 simulation A independent,leave-one-out,2,fixed 6 km,-27050.733295835125,0.015533541111348559
+4 simulation A independent,leave-one-out,2,fixed 7.5 km,-25589.882230682524,0.015254604124027194
+4 simulation A independent,leave-one-out,2,fixed 9 km,-24697.064446555854,0.015100329657918037
+4 simulation A independent,leave-one-out,2,fixed 11 km,-23969.913711068795,0.01498806273490904
+4 simulation A independent,leave-one-out,2,fixed 13 km,-23527.46065807048,0.014926861336025346
+4 simulation A independent,leave-one-out,2,fixed 15 km,-23260.098217636958,0.014892901503213894
+4 simulation A independent,leave-one-out,2,fixed 18 km,-23040.185884947863,0.014869172243636925
+4 simulation A independent,leave-one-out,2,fixed 22 km,-22926.165507963626,0.014862047866668797
+4 simulation A independent,leave-one-out,2,fixed 27 km,-22903.25224963508,0.014869306183179765
+4 simulation A independent,leave-one-out,2,fixed 33 km,-22947.06065788871,0.0148863774123718
+4 simulation A independent,leave-one-out,2,fixed 40 km,-23032.81726197424,0.014909907058896487
+4 simulation A independent,leave-one-out,2,adaptive K=40,-24461.53698626646,0.014904743211377596
+4 simulation A independent,leave-one-out,2,adaptive K=80,-23478.933223590597,0.01485092836058914
+4 simulation A independent,leave-one-out,2,adaptive K=120,-23136.251478524544,0.014842861578151834
+4 simulation A independent,leave-one-out,2,adaptive K=160,-22971.22469868432,0.01484408829844398
+4 simulation A independent,leave-one-out,2,adaptive K=240,-22855.592223646385,0.014854594278964735
+4 simulation A independent,leave-one-out,2,adaptive K=320,-22829.795763692062,0.014865591636289976
+4 simulation A independent,leave-one-out,2,adaptive K=480,-22847.03319633823,0.014880810105723749
+4 simulation A independent,same-day 100 km,2,fixed 3 km,-34473.17228280372,0.017168076046605984
+4 simulation A independent,same-day 100 km,2,fixed 4 km,-30880.332429464615,0.01633797063411647
+4 simulation A independent,same-day 100 km,2,fixed 5 km,-28635.665950295275,0.01585559290591404
+4 simulation A independent,same-day 100 km,2,fixed 6 km,-27118.0178450161,0.01554605503024514
+4 simulation A independent,same-day 100 km,2,fixed 7.5 km,-25642.98981566346,0.015264895478517051
+4 simulation A independent,same-day 100 km,2,fixed 9 km,-24738.52793693201,0.015110629234013259
+4 simulation A independent,same-day 100 km,2,fixed 11 km,-24006.24644941198,0.014998690319587723
+4 simulation A independent,same-day 100 km,2,fixed 13 km,-23563.280117488885,0.014937572612338927
+4 simulation A independent,same-day 100 km,2,fixed 15 km,-23296.66952628345,0.014903332954353936
+4 simulation A independent,same-day 100 km,2,fixed 18 km,-23076.196570248016,0.014878755596107716
+4 simulation A independent,same-day 100 km,2,fixed 22 km,-22960.061421879964,0.014870285827966099
+4 simulation A independent,same-day 100 km,2,fixed 27 km,-22933.672138032445,0.014876049140429306
+4 simulation A independent,same-day 100 km,2,fixed 33 km,-22973.66345659134,0.014891877623723874
+4 simulation A independent,same-day 100 km,2,fixed 40 km,-23055.988475704264,0.01491445249258583
+4 simulation A independent,same-day 100 km,2,adaptive K=40,-24514.830457897224,0.0149181436727218
+4 simulation A independent,same-day 100 km,2,adaptive K=80,-23518.909889267066,0.014861691604436188
+4 simulation A independent,same-day 100 km,2,adaptive K=120,-23170.946340118207,0.014852154773032714
+4 simulation A independent,same-day 100 km,2,adaptive K=160,-23004.24946220535,0.014852481876550043
+4 simulation A independent,same-day 100 km,2,adaptive K=240,-22886.743499334883,0.014861845044779925
+4 simulation A independent,same-day 100 km,2,adaptive K=320,-22859.750462191376,0.014872112908055764
+4 simulation A independent,same-day 100 km,2,adaptive K=480,-22875.069168147384,0.014886442281527667
+4 simulation A independent,buffer 10 km,2,fixed 3 km,-36507.92204564107,0.017449082807645
+4 simulation A independent,buffer 10 km,2,fixed 4 km,-31822.32547247054,0.016435637178544998
+4 simulation A independent,buffer 10 km,2,fixed 5 km,-29296.18645262474,0.015910274440190338
+4 simulation A independent,buffer 10 km,2,fixed 6 km,-27552.861866551324,0.015575140743516855
+4 simulation A independent,buffer 10 km,2,fixed 7.5 km,-25961.998926252912,0.01530109626611956
+4 simulation A independent,buffer 10 km,2,fixed 9 km,-24981.79067002896,0.015138410481714501
+4 simulation A independent,buffer 10 km,2,fixed 11 km,-24187.366522851124,0.015022726625931352
+4 simulation A independent,buffer 10 km,2,fixed 13 km,-23719.013553999524,0.014958261319582411
+4 simulation A independent,buffer 10 km,2,fixed 15 km,-23434.85540576996,0.014921570784358027
+4 simulation A independent,buffer 10 km,2,fixed 18 km,-23194.984686304262,0.014894227298777766
+4 simulation A independent,buffer 10 km,2,fixed 22 km,-23063.686370153373,0.014883499525967823
+4 simulation A independent,buffer 10 km,2,fixed 27 km,-23021.870121546006,0.014887772051434007
+4 simulation A independent,buffer 10 km,2,fixed 33 km,-23046.47402814852,0.014902524537221296
+4 simulation A independent,buffer 10 km,2,fixed 40 km,-23115.324817092438,0.014923934074474694
+4 simulation A independent,buffer 10 km,2,adaptive K=40,-23696.082576325673,0.014897118568654034
+4 simulation A independent,buffer 10 km,2,adaptive K=80,-23235.632451739573,0.014873024089019034
+4 simulation A independent,buffer 10 km,2,adaptive K=120,-23077.13527129039,0.014870260563454018
+4 simulation A independent,buffer 10 km,2,adaptive K=160,-23005.957961087326,0.014872452409154555
+4 simulation A independent,buffer 10 km,2,adaptive K=240,-22950.99195931384,0.014881334026833216
+4 simulation A independent,buffer 10 km,2,adaptive K=320,-22944.389210506117,0.014889758225737444
+4 simulation A independent,buffer 10 km,2,adaptive K=480,-22966.419563154916,0.014901165841290854
+4 simulation A independent,oracle,3,fixed 3 km,-34002.98797757117,0.002717293545653091
+4 simulation A independent,oracle,3,fixed 4 km,-30659.902113431504,0.001962843908577826
+4 simulation A independent,oracle,3,fixed 5 km,-28514.94457185741,0.0015471650145719306
+4 simulation A independent,oracle,3,fixed 6 km,-27057.70988543325,0.0012968249396607756
+4 simulation A independent,oracle,3,fixed 7.5 km,-25645.76564242632,0.001074944259759081
+4 simulation A independent,oracle,3,fixed 9 km,-24774.905277618753,0.0009501435802141051
+4 simulation A independent,oracle,3,fixed 11 km,-24075.670279078113,0.0008584470049925751
+4 simulation A independent,oracle,3,fixed 13 km,-23676.884328744054,0.0008103666151207609
+4 simulation A independent,oracle,3,fixed 15 km,-23444.25450186252,0.000784893204254614
+4 simulation A independent,oracle,3,fixed 18 km,-23264.421014425003,0.0007688124186140989
+4 simulation A independent,oracle,3,fixed 22 km,-23177.937435075866,0.0007669293700290812
+4 simulation A independent,oracle,3,fixed 27 km,-23172.29297433509,0.000776890440887669
+4 simulation A independent,oracle,3,fixed 33 km,-23223.027137238976,0.0007949923155676838
+4 simulation A independent,oracle,3,fixed 40 km,-23309.612875453025,0.0008183984731158985
+4 simulation A independent,oracle,3,adaptive K=40,-24862.521347561888,0.000810828688964366
+4 simulation A independent,oracle,3,adaptive K=80,-23783.477782890695,0.0007604835929719533
+4 simulation A independent,oracle,3,adaptive K=120,-23412.448575441857,0.0007523653503065643
+4 simulation A independent,oracle,3,adaptive K=160,-23251.75225155188,0.0007537337258139155
+4 simulation A independent,oracle,3,adaptive K=240,-23132.460136578877,0.0007636796859165069
+4 simulation A independent,oracle,3,adaptive K=320,-23108.01216993272,0.000774250846353344
+4 simulation A independent,oracle,3,adaptive K=480,-23125.709946341383,0.0007894049860954657
+4 simulation A independent,leave-one-out,3,fixed 3 km,-34586.55927752595,0.01736746976891255
+4 simulation A independent,leave-one-out,3,fixed 4 km,-30986.11517116639,0.016534397042802598
+4 simulation A independent,leave-one-out,3,fixed 5 km,-28679.290803650503,0.016058141281242385
+4 simulation A independent,leave-one-out,3,fixed 6 km,-27084.796427646055,0.01576209155487644
+4 simulation A independent,leave-one-out,3,fixed 7.5 km,-25601.32433285143,0.015503247102480832
+4 simulation A independent,leave-one-out,3,fixed 9 km,-24711.262200583937,0.015358353480641653
+4 simulation A independent,leave-one-out,3,fixed 11 km,-24022.369489895565,0.015245204315412242
+4 simulation A independent,leave-one-out,3,fixed 13 km,-23638.49615211214,0.015183325131486082
+4 simulation A independent,leave-one-out,3,fixed 15 km,-23418.71163317868,0.015148373778351201
+4 simulation A independent,leave-one-out,3,fixed 18 km,-23252.82215987504,0.015123061496044598
+4 simulation A independent,leave-one-out,3,fixed 22 km,-23174.02398107193,0.015113821537200115
+4 simulation A independent,leave-one-out,3,fixed 27 km,-23172.85039294678,0.015118245739912882
+4 simulation A independent,leave-one-out,3,fixed 33 km,-23229.27891097151,0.015132639607368728
+4 simulation A independent,leave-one-out,3,fixed 40 km,-23315.701613374215,0.015154078751099271
+4 simulation A independent,leave-one-out,3,adaptive K=40,-24665.45005930485,0.015169673217031807
+4 simulation A independent,leave-one-out,3,adaptive K=80,-23643.59222704547,0.015106079973784093
+4 simulation A independent,leave-one-out,3,adaptive K=120,-23322.68537095236,0.01509474862152667
+4 simulation A independent,leave-one-out,3,adaptive K=160,-23200.109033271416,0.015094935475102853
+4 simulation A independent,leave-one-out,3,adaptive K=240,-23121.56599072277,0.015103003661738603
+4 simulation A independent,leave-one-out,3,adaptive K=320,-23111.253473782413,0.015112572151797685
+4 simulation A independent,leave-one-out,3,adaptive K=480,-23139.277233590095,0.015127377350010551
+4 simulation A independent,same-day 100 km,3,fixed 3 km,-34838.90658159596,0.01741663823919758
+4 simulation A independent,same-day 100 km,3,fixed 4 km,-31191.923118845654,0.016558107317546592
+4 simulation A independent,same-day 100 km,3,fixed 5 km,-28863.865240483698,0.016075777535147804
+4 simulation A independent,same-day 100 km,3,fixed 6 km,-27225.43106449389,0.015774311332510862
+4 simulation A independent,same-day 100 km,3,fixed 7.5 km,-25717.084473101466,0.015513830789713913
+4 simulation A independent,same-day 100 km,3,fixed 9 km,-24804.27235115611,0.015368617845211619
+4 simulation A independent,same-day 100 km,3,fixed 11 km,-24094.745439673366,0.015254584386035254
+4 simulation A independent,same-day 100 km,3,fixed 13 km,-23697.15025606446,0.015191999568837244
+4 simulation A independent,same-day 100 km,3,fixed 15 km,-23468.79508051023,0.015156478929598411
+4 simulation A independent,same-day 100 km,3,fixed 18 km,-23294.066251001615,0.01513027676074945
+4 simulation A independent,same-day 100 km,3,fixed 22 km,-23207.571467723646,0.01511987881732818
+4 simulation A independent,same-day 100 km,3,fixed 27 km,-23201.10073797604,0.01512328217805054
+4 simulation A independent,same-day 100 km,3,fixed 33 km,-23253.50287978324,0.015136912958287828
+4 simulation A independent,same-day 100 km,3,fixed 40 km,-23336.42636270337,0.015157766390345875
+4 simulation A independent,same-day 100 km,3,adaptive K=40,-24699.457040823876,0.015178587635248984
+4 simulation A independent,same-day 100 km,3,adaptive K=80,-23672.580732639464,0.015113416690895328
+4 simulation A independent,same-day 100 km,3,adaptive K=120,-23351.171513452093,0.01510122666866407
+4 simulation A independent,same-day 100 km,3,adaptive K=160,-23228.217190631065,0.015100962130341478
+4 simulation A independent,same-day 100 km,3,adaptive K=240,-23148.780871011564,0.015108408773634804
+4 simulation A independent,same-day 100 km,3,adaptive K=320,-23137.680479840914,0.015117530384143534
+4 simulation A independent,same-day 100 km,3,adaptive K=480,-23164.38994011985,0.015131879405827851
+4 simulation A independent,buffer 10 km,3,fixed 3 km,-37162.11209777055,0.017820754206744692
+4 simulation A independent,buffer 10 km,3,fixed 4 km,-32313.08795843846,0.016849306578239947
+4 simulation A independent,buffer 10 km,3,fixed 5 km,-29544.713005980866,0.016303706858915464
+4 simulation A independent,buffer 10 km,3,fixed 6 km,-27756.931945024182,0.015964172951872087
+4 simulation A independent,buffer 10 km,3,fixed 7.5 km,-26099.666051904256,0.015639581758323407
+4 simulation A independent,buffer 10 km,3,fixed 9 km,-25108.772508181137,0.015458434923074879
+4 simulation A independent,buffer 10 km,3,fixed 11 km,-24334.661219777365,0.015316667838136719
+4 simulation A independent,buffer 10 km,3,fixed 13 km,-23900.31704189158,0.015238983622743734
+4 simulation A independent,buffer 10 km,3,fixed 15 km,-23653.411746262325,0.015194749188085105
+4 simulation A independent,buffer 10 km,3,fixed 18 km,-23459.313914162347,0.01516059304577965
+4 simulation A independent,buffer 10 km,3,fixed 22 km,-23351.10704217767,0.015143216350102956
+4 simulation A independent,buffer 10 km,3,fixed 27 km,-23322.471304078652,0.015141056011766149
+4 simulation A independent,buffer 10 km,3,fixed 33 km,-23348.396534199215,0.015150840221212722
+4 simulation A independent,buffer 10 km,3,fixed 40 km,-23411.866214624566,0.015169045862523291
+4 simulation A independent,buffer 10 km,3,adaptive K=40,-23798.271421655932,0.015156484132006149
+4 simulation A independent,buffer 10 km,3,adaptive K=80,-23429.853308325757,0.01512660428155744
+4 simulation A independent,buffer 10 km,3,adaptive K=120,-23305.911782487692,0.01512150313461298
+4 simulation A independent,buffer 10 km,3,adaptive K=160,-23257.711389602617,0.01512266411650803
+4 simulation A independent,buffer 10 km,3,adaptive K=240,-23233.16686103643,0.015129368003413407
+4 simulation A independent,buffer 10 km,3,adaptive K=320,-23237.672610046367,0.015136595388877133
+4 simulation A independent,buffer 10 km,3,adaptive K=480,-23265.810385902867,0.015148347043628187
+"4 simulation B clustered (same day, same ecoregion)",oracle,1,fixed 3 km,-44148.44339290247,0.0038120331490013666
+"4 simulation B clustered (same day, same ecoregion)",oracle,1,fixed 4 km,-39495.794393514305,0.002767570642034121
+"4 simulation B clustered (same day, same ecoregion)",oracle,1,fixed 5 km,-36670.19367904469,0.0021785771463462404
+"4 simulation B clustered (same day, same ecoregion)",oracle,1,fixed 6 km,-34861.64089487165,0.0018219790294432463
+"4 simulation B clustered (same day, same ecoregion)",oracle,1,fixed 7.5 km,-33183.12666920937,0.0015059404034969324
+"4 simulation B clustered (same day, same ecoregion)",oracle,1,fixed 9 km,-32205.079194492093,0.001326211338128128
+"4 simulation B clustered (same day, same ecoregion)",oracle,1,fixed 11 km,-31458.372708373383,0.0011922086803613052
+"4 simulation B clustered (same day, same ecoregion)",oracle,1,fixed 13 km,-31042.114562842526,0.0011195140206660382
+"4 simulation B clustered (same day, same ecoregion)",oracle,1,fixed 15 km,-30803.748502344544,0.0010793452900474713
+"4 simulation B clustered (same day, same ecoregion)",oracle,1,fixed 18 km,-30623.47322803447,0.0010533386742405297
+"4 simulation B clustered (same day, same ecoregion)",oracle,1,fixed 22 km,-30549.595600701912,0.0010512552036552364
+"4 simulation B clustered (same day, same ecoregion)",oracle,1,fixed 27 km,-30571.760093306082,0.0010698620605379134
+"4 simulation B clustered (same day, same ecoregion)",oracle,1,fixed 33 km,-30659.39658045041,0.001101681144254533
+"4 simulation B clustered (same day, same ecoregion)",oracle,1,fixed 40 km,-30781.176690330216,0.0011407225308037172
+"4 simulation B clustered (same day, same ecoregion)",oracle,1,adaptive K=40,-32195.539338593226,0.0010961305660069172
+"4 simulation B clustered (same day, same ecoregion)",oracle,1,adaptive K=80,-31028.55182160301,0.0010293026736242588
+"4 simulation B clustered (same day, same ecoregion)",oracle,1,adaptive K=120,-30674.129644861634,0.0010238723052454612
+"4 simulation B clustered (same day, same ecoregion)",oracle,1,adaptive K=160,-30532.228589322112,0.0010297716792087186
+"4 simulation B clustered (same day, same ecoregion)",oracle,1,adaptive K=240,-30451.368969377403,0.0010486699644685026
+"4 simulation B clustered (same day, same ecoregion)",oracle,1,adaptive K=320,-30453.49336103245,0.001065976059251285
+"4 simulation B clustered (same day, same ecoregion)",oracle,1,adaptive K=480,-30503.610686857435,0.0010901466664109134
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,1,fixed 3 km,-45075.21453946573,0.0241519206012871
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,1,fixed 4 km,-40237.29491369637,0.023049774509094175
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,1,fixed 5 km,-37295.70567544412,0.02243586062012411
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,1,fixed 6 km,-35427.62723719467,0.02206837561968281
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,1,fixed 7.5 km,-33607.774080660485,0.02173645858677487
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,1,fixed 9 km,-32557.386521858964,0.021550368708429524
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,1,fixed 11 km,-31768.2901367593,0.021405449541887896
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,1,fixed 13 km,-31346.03154822057,0.02132778447230647
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,1,fixed 15 km,-31095.657535905368,0.021284458679737297
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,1,fixed 18 km,-30925.00768205915,0.02125954045569319
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,1,fixed 22 km,-30869.969241493614,0.021261134098285128
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,1,fixed 27 km,-30900.34293728716,0.02128275781407465
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,1,fixed 33 km,-30987.85367569035,0.02131675426831888
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,1,fixed 40 km,-31108.438951815348,0.02135814510873116
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,1,adaptive K=40,-32578.672698129725,0.0213064477362919
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,1,adaptive K=80,-31366.92849075683,0.02123795677548368
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,1,adaptive K=120,-30995.319968885065,0.0212325752122833
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,1,adaptive K=160,-30839.056887020903,0.021238871226735626
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,1,adaptive K=240,-30758.245927968273,0.02125927489311149
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,1,adaptive K=320,-30764.565452048577,0.02127833370433728
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,1,adaptive K=480,-30824.045503645197,0.02130593403943145
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,1,fixed 3 km,-45876.563055597115,0.024358407104623066
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,1,fixed 4 km,-40875.319124587724,0.02322284018698249
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,1,fixed 5 km,-37778.40219706956,0.022574658113976152
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,1,fixed 6 km,-35813.92425816339,0.022180976597133393
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,1,fixed 7.5 km,-33903.70030074693,0.021820312929300915
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,1,fixed 9 km,-32794.302486086366,0.02161743543706754
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,1,fixed 11 km,-31952.87038147846,0.021459995940234376
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,1,fixed 13 km,-31495.40640658629,0.02137444982717778
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,1,fixed 15 km,-31221.50767512524,0.021325227503651907
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,1,fixed 18 km,-31029.91093460862,0.021293501372436508
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,1,fixed 22 km,-30957.66236390586,0.02128850212581307
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,1,fixed 27 km,-30973.999989267308,0.021304458830065195
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,1,fixed 33 km,-31050.069064551655,0.021333874388748862
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,1,fixed 40 km,-31160.901862436513,0.02137166884402743
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,1,adaptive K=40,-32788.27061016018,0.02135549191069762
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,1,adaptive K=80,-31511.13760435355,0.021274143556393867
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,1,adaptive K=120,-31115.72142824297,0.021262728925402236
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,1,adaptive K=160,-30946.5548995407,0.0212655198437317
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,1,adaptive K=240,-30851.548500667144,0.021281651416890143
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,1,adaptive K=320,-30849.28649444696,0.02129814296653697
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,1,adaptive K=480,-30898.374909925267,0.021323012975033653
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,1,fixed 3 km,-48966.3409461445,0.025010255733733174
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,1,fixed 4 km,-42085.33773275421,0.023626891728985678
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,1,fixed 5 km,-38566.2181164006,0.022887098608579973
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,1,fixed 6 km,-36356.222590377874,0.022425554742292873
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,1,fixed 7.5 km,-34293.93704437567,0.022001459353022498
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,1,fixed 9 km,-33079.65625671229,0.021744552840638205
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,1,fixed 11 km,-32185.807695254196,0.021548241189122165
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,1,fixed 13 km,-31687.181771747353,0.021439977110345627
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,1,fixed 15 km,-31390.51555560736,0.02137731224517805
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,1,fixed 18 km,-31170.359325566627,0.021332162444276166
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,1,fixed 22 km,-31077.50579046622,0.021316062955943453
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,1,fixed 27 km,-31076.42187862423,0.021325283631670425
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,1,fixed 33 km,-31135.792831866376,0.02135098416604068
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,1,fixed 40 km,-31231.840064598393,0.0213861054539588
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,1,adaptive K=40,-31478.788218609632,0.021312860872115456
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,1,adaptive K=80,-31096.153991871088,0.021286600362613834
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,1,adaptive K=120,-30982.113058688443,0.021288002179940112
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,1,adaptive K=160,-30943.388893695555,0.02129498991254824
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,1,adaptive K=240,-30942.413338363654,0.021311801372999973
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,1,adaptive K=320,-30966.257247424965,0.021326285930719596
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,1,adaptive K=480,-31021.61777301477,0.021347676851213523
+"4 simulation B clustered (same day, same ecoregion)",oracle,2,fixed 3 km,-44000.04364114844,0.0036641835065264515
+"4 simulation B clustered (same day, same ecoregion)",oracle,2,fixed 4 km,-39458.19977862522,0.0026666924266871895
+"4 simulation B clustered (same day, same ecoregion)",oracle,2,fixed 5 km,-36662.77427277418,0.002108015741532951
+"4 simulation B clustered (same day, same ecoregion)",oracle,2,fixed 6 km,-34851.0560474049,0.001771518332016493
+"4 simulation B clustered (same day, same ecoregion)",oracle,2,fixed 7.5 km,-33174.226146856294,0.0014746595471710525
+"4 simulation B clustered (same day, same ecoregion)",oracle,2,fixed 9 km,-32203.871376485316,0.0013042180450607162
+"4 simulation B clustered (same day, same ecoregion)",oracle,2,fixed 11 km,-31459.42665058641,0.0011763179417469392
+"4 simulation B clustered (same day, same ecoregion)",oracle,2,fixed 13 km,-31040.085730509792,0.0011090243324811395
+"4 simulation B clustered (same day, same ecoregion)",oracle,2,fixed 15 km,-30801.343234129352,0.0010744190960177416
+"4 simulation B clustered (same day, same ecoregion)",oracle,2,fixed 18 km,-30628.233212019564,0.0010546086498818949
+"4 simulation B clustered (same day, same ecoregion)",oracle,2,fixed 22 km,-30558.786462327265,0.0010564139551590642
+"4 simulation B clustered (same day, same ecoregion)",oracle,2,fixed 27 km,-30584.836903896678,0.0010767454382389456
+"4 simulation B clustered (same day, same ecoregion)",oracle,2,fixed 33 km,-30672.762902715756,0.001109957959058284
+"4 simulation B clustered (same day, same ecoregion)",oracle,2,fixed 40 km,-30798.577146697004,0.001150405879034016
+"4 simulation B clustered (same day, same ecoregion)",oracle,2,adaptive K=40,-32204.703667918948,0.0010919137883309532
+"4 simulation B clustered (same day, same ecoregion)",oracle,2,adaptive K=80,-31075.759829087547,0.001031965709235771
+"4 simulation B clustered (same day, same ecoregion)",oracle,2,adaptive K=120,-30721.750233640534,0.0010280599211008553
+"4 simulation B clustered (same day, same ecoregion)",oracle,2,adaptive K=160,-30579.291252803454,0.0010353314968300118
+"4 simulation B clustered (same day, same ecoregion)",oracle,2,adaptive K=240,-30498.568297086942,0.001055783470209614
+"4 simulation B clustered (same day, same ecoregion)",oracle,2,adaptive K=320,-30496.505802611326,0.0010742549904706297
+"4 simulation B clustered (same day, same ecoregion)",oracle,2,adaptive K=480,-30537.823401357615,0.0010998848450673368
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,2,fixed 3 km,-44483.18052000043,0.023817164660062184
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,2,fixed 4 km,-39724.22395521989,0.022767750444478978
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,2,fixed 5 km,-36864.77135151476,0.02217782394901019
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,2,fixed 6 km,-35093.96610229687,0.021824882190284535
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,2,fixed 7.5 km,-33311.93012267035,0.021480588905543052
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,2,fixed 9 km,-32292.249986317307,0.021289394277157637
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,2,fixed 11 km,-31506.108122794034,0.02113465915105376
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,2,fixed 13 km,-31073.921454922864,0.02105548219722977
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,2,fixed 15 km,-30827.17534344271,0.021011962540033815
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,2,fixed 18 km,-30654.638569425304,0.020982040374216655
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,2,fixed 22 km,-30587.737592606536,0.02097519196727331
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,2,fixed 27 km,-30601.164828717847,0.020989194191762733
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,2,fixed 33 km,-30670.537808831374,0.02101696536966135
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,2,fixed 40 km,-30780.459081575937,0.021051912131871717
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,2,adaptive K=40,-32202.643995931918,0.021027951370823524
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,2,adaptive K=80,-31028.539075263747,0.02095175377274072
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,2,adaptive K=120,-30659.667057305905,0.020943451572403033
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,2,adaptive K=160,-30516.733483716365,0.020947960091486525
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,2,adaptive K=240,-30440.608553949103,0.020964076145544196
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,2,adaptive K=320,-30442.67274496567,0.02097960032878143
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,2,adaptive K=480,-30491.60244419561,0.021002339703030653
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,2,fixed 3 km,-45147.582207447034,0.02400265570756723
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,2,fixed 4 km,-40238.91804473405,0.022922701054992112
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,2,fixed 5 km,-37264.189535474514,0.02230193997160653
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,2,fixed 6 km,-35414.731412824694,0.021926103539749123
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,2,fixed 7.5 km,-33571.717823584,0.021557609571496168
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,2,fixed 9 km,-32503.050891433457,0.02135011640448371
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,2,fixed 11 km,-31678.533642926603,0.021181618761037083
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,2,fixed 13 km,-31220.748917166435,0.021094376585674167
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,2,fixed 15 km,-30953.038871555782,0.021045786249037135
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,2,fixed 18 km,-30760.722142106362,0.02101082460548181
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,2,fixed 22 km,-30674.877634179535,0.020999364980154697
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,2,fixed 27 km,-30673.25875825357,0.02100925886864326
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,2,fixed 33 km,-30731.027727707635,0.02103356373968816
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,2,fixed 40 km,-30831.71118070033,0.021065647221990263
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,2,adaptive K=40,-32372.915143554575,0.021068909606694036
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,2,adaptive K=80,-31158.682815155516,0.020983306962380165
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,2,adaptive K=120,-30770.428591797376,0.02097046979630063
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,2,adaptive K=160,-30617.455326262887,0.020972273709466728
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,2,adaptive K=240,-30530.141626245655,0.02098525066114742
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,2,adaptive K=320,-30524.668513904064,0.02099875460549175
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,2,adaptive K=480,-30564.413471698394,0.02101942518266054
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,2,fixed 3 km,-48291.81355495682,0.024518176193775904
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,2,fixed 4 km,-41384.87305302254,0.023120917718575596
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,2,fixed 5 km,-37968.85853033946,0.02239387243788417
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,2,fixed 6 km,-35955.262289820166,0.02197234731110031
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,2,fixed 7.5 km,-33912.91144988153,0.021560825332435616
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,2,fixed 9 km,-32745.902546646226,0.021338902462062142
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,2,fixed 11 km,-31867.645797093435,0.021176756257157685
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,2,fixed 13 km,-31380.59475357998,0.02109453586007246
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,2,fixed 15 km,-31096.465990201537,0.021048729212519362
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,2,fixed 18 km,-30886.63331996704,0.021015669928848346
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,2,fixed 22 km,-30781.953418616453,0.021005443584265593
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,2,fixed 27 km,-30762.96724433193,0.02101615141023938
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,2,fixed 33 km,-30804.777856869558,0.02104069894693904
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,2,fixed 40 km,-30892.386080005326,0.021072624027237436
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,2,adaptive K=40,-31289.357018273542,0.02101252284509334
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,2,adaptive K=80,-30847.67323850636,0.02098505033201883
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,2,adaptive K=120,-30709.60606919493,0.02098436232944428
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,2,adaptive K=160,-30654.22274141672,0.020989303506154664
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,2,adaptive K=240,-30626.389379513843,0.0210035923374801
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,2,adaptive K=320,-30635.259578125748,0.02101594235575339
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,2,adaptive K=480,-30672.97905287999,0.02103365506579985
+"4 simulation B clustered (same day, same ecoregion)",oracle,3,fixed 3 km,-43981.21156931122,0.003717191054909416
+"4 simulation B clustered (same day, same ecoregion)",oracle,3,fixed 4 km,-39354.89679764383,0.0026995014340202594
+"4 simulation B clustered (same day, same ecoregion)",oracle,3,fixed 5 km,-36568.85988717955,0.002125422027612838
+"4 simulation B clustered (same day, same ecoregion)",oracle,3,fixed 6 km,-34780.340739319596,0.0017768778998596528
+"4 simulation B clustered (same day, same ecoregion)",oracle,3,fixed 7.5 km,-33137.3308282628,0.0014704329708298807
+"4 simulation B clustered (same day, same ecoregion)",oracle,3,fixed 9 km,-32177.442679380878,0.001298038619874463
+"4 simulation B clustered (same day, same ecoregion)",oracle,3,fixed 11 km,-31440.075075052344,0.0011730609698334079
+"4 simulation B clustered (same day, same ecoregion)",oracle,3,fixed 13 km,-31038.45990546624,0.0011100323902829003
+"4 simulation B clustered (same day, same ecoregion)",oracle,3,fixed 15 km,-30812.08514733749,0.0010777139859400005
+"4 simulation B clustered (same day, same ecoregion)",oracle,3,fixed 18 km,-30644.58073630648,0.0010584550039253414
+"4 simulation B clustered (same day, same ecoregion)",oracle,3,fixed 22 km,-30579.54144775503,0.0010605914398641254
+"4 simulation B clustered (same day, same ecoregion)",oracle,3,fixed 27 km,-30602.580538225553,0.0010804822431165761
+"4 simulation B clustered (same day, same ecoregion)",oracle,3,fixed 33 km,-30681.901392390173,0.0011113247841315216
+"4 simulation B clustered (same day, same ecoregion)",oracle,3,fixed 40 km,-30797.673816417937,0.0011487838031576394
+"4 simulation B clustered (same day, same ecoregion)",oracle,3,adaptive K=40,-32239.31261259566,0.0011071343538347521
+"4 simulation B clustered (same day, same ecoregion)",oracle,3,adaptive K=80,-31070.229365559517,0.0010429008725774695
+"4 simulation B clustered (same day, same ecoregion)",oracle,3,adaptive K=120,-30709.426286299862,0.0010369453850251672
+"4 simulation B clustered (same day, same ecoregion)",oracle,3,adaptive K=160,-30568.75374633695,0.001042138263884185
+"4 simulation B clustered (same day, same ecoregion)",oracle,3,adaptive K=240,-30488.91246307471,0.0010595845392820655
+"4 simulation B clustered (same day, same ecoregion)",oracle,3,adaptive K=320,-30488.50655512962,0.001076202961450068
+"4 simulation B clustered (same day, same ecoregion)",oracle,3,adaptive K=480,-30536.68247542703,0.001100180278155785
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,3,fixed 3 km,-44779.37884476662,0.0238637915198055
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,3,fixed 4 km,-39984.71419537507,0.02279271218734861
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,3,fixed 5 km,-37120.86666047586,0.022183689409442195
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,3,fixed 6 km,-35225.24931555902,0.021798469710607445
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,3,fixed 7.5 km,-33441.74852799607,0.021463974141052555
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,3,fixed 9 km,-32423.965732150333,0.02128804864616349
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,3,fixed 11 km,-31632.07794575345,0.021154802696550668
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,3,fixed 13 km,-31198.73069523333,0.021081754790481272
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,3,fixed 15 km,-30944.820828681943,0.02104109856061467
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,3,fixed 18 km,-30745.118863420605,0.021016588110537165
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,3,fixed 22 km,-30654.807789853032,0.02101364279529759
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,3,fixed 27 km,-30657.616354769292,0.021030623759547916
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,3,fixed 33 km,-30736.458435628414,0.021061503154588854
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,3,fixed 40 km,-30856.545106734375,0.021101659106631598
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,3,adaptive K=40,-32270.22978871417,0.021066046107379246
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,3,adaptive K=80,-31111.689349011,0.02099351283277409
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,3,adaptive K=120,-30766.311931162643,0.02098542729371406
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,3,adaptive K=160,-30631.144146572962,0.020990214517243266
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,3,adaptive K=240,-30549.638480626923,0.02100868158740288
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,3,adaptive K=320,-30549.603777743774,0.021027080436286885
+"4 simulation B clustered (same day, same ecoregion)",leave-one-out,3,adaptive K=480,-30598.690658903066,0.021053550862902955
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,3,fixed 3 km,-45540.356359484955,0.024062949035664874
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,3,fixed 4 km,-40568.76041848246,0.022943903410709014
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,3,fixed 5 km,-37569.39431889403,0.022307818379491424
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,3,fixed 6 km,-35590.13206543402,0.0219106382677881
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,3,fixed 7.5 km,-33728.417477404255,0.021552668510931305
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,3,fixed 9 km,-32657.508665399368,0.02135973619450582
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,3,fixed 11 km,-31820.840259404456,0.021213732009154745
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,3,fixed 13 km,-31353.247720048334,0.02113006631297186
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,3,fixed 15 km,-31078.223087095514,0.02108197915765798
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,3,fixed 18 km,-30857.173676051723,0.0210497527325
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,3,fixed 22 km,-30748.986209412258,0.021040349468255296
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,3,fixed 27 km,-30738.271559677385,0.021052357825914074
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,3,fixed 33 km,-30805.933645019773,0.02107931941454843
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,3,fixed 40 km,-30916.41043013755,0.02111637130512353
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,3,adaptive K=40,-32467.337867507293,0.021118322830242384
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,3,adaptive K=80,-31257.690182942104,0.021030990448550422
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,3,adaptive K=120,-30888.08445887557,0.021016191832320678
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,3,adaptive K=160,-30740.25590433139,0.021017264819227683
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,3,adaptive K=240,-30644.214860210253,0.021031490101325226
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,3,adaptive K=320,-30636.162864886122,0.02104751080740008
+"4 simulation B clustered (same day, same ecoregion)",same-day 100 km,3,adaptive K=480,-30676.43773012985,0.021071568274693937
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,3,fixed 3 km,-48500.784830182616,0.02467745689800475
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,3,fixed 4 km,-41869.69420768199,0.023219623850956987
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,3,fixed 5 km,-38451.18675298943,0.022494444296398134
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,3,fixed 6 km,-36236.72133293878,0.02206456930192626
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,3,fixed 7.5 km,-34186.486062084885,0.02167560293906277
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,3,fixed 9 km,-33028.014876191664,0.021464550351922584
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,3,fixed 11 km,-32131.021723566744,0.021291055938524046
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,3,fixed 13 km,-31624.11918541583,0.021191149894887313
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,3,fixed 15 km,-31317.35683788312,0.021131844641108417
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,3,fixed 18 km,-31056.568360835925,0.02108829447069954
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,3,fixed 22 km,-30910.320137088376,0.021069826618822216
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,3,fixed 27 km,-30864.59447157336,0.021074972684465777
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,3,fixed 33 km,-30903.22380885254,0.021096888507490363
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,3,fixed 40 km,-30991.384998460584,0.0211304189745158
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,3,adaptive K=40,-31443.743382481258,0.021083043364169694
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,3,adaptive K=80,-30979.17444017488,0.021042111573295795
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,3,adaptive K=120,-30833.755778213366,0.021038411298429722
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,3,adaptive K=160,-30776.291612132994,0.021043359003694372
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,3,adaptive K=240,-30746.302156035574,0.021058560177361543
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,3,adaptive K=320,-30754.82896149651,0.021072738669332854
+"4 simulation B clustered (same day, same ecoregion)",buffer 10 km,3,adaptive K=480,-30793.381501822412,0.021093127069588186

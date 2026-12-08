@@ -1,0 +1,27 @@
+# Data: about 24 GB, rebuilt from public sources (see DATA.md). Only the small cross-validation
+# results and the tuning table are committed.
+data/*
+!data/*cv_results*.csv
+!data/gbm_random_search*.csv
+
+# Working material that is not part of the published project:
+# copy of the earlier CSCI 502 project (its own repository)
+CSCI502/
+# copyrighted papers, cited in the report instead
+lit_review/
+# literature-search tool outputs
+litsearch/
+# abandoned scripts (post-ignition weather leaks the outcome; ERA5-Land was never used)
+code/unused/
+# working notes between sessions, and the course assignment handout
+HANDOFF.md
+project_skeleton.md
+Assignment_graduate_project_JR.pdf
+# 20 MB vector copy of Figure 1a, rebuilt by figures/fig1a_data_flowchart.py
+figures/*.pdf
+
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store

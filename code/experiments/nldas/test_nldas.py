@@ -13,7 +13,7 @@ Sets (tuned LightGBM, Table A1 settings, no retuning; five-fold CV on 1992-2014,
   B  base + the 10 NLDAS predictors
 Keep rule (same as every other group): mean gain over A and at least 4 of 5 folds up.
 
-Run from the repository root (my_work/Grad Project):  python code/experiments/nldas/test_nldas.py
+Run from the repository root (my_work/Grad_Project):  python code/experiments/nldas/test_nldas.py
 Writes data/results/nldas_cv_results.csv.
 """
 import numpy as np

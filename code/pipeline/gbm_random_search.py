@@ -1,6 +1,6 @@
 """Random hyperparameter search for gradient boosting (Appendix Table A1).
 
-Run from the repository root (my_work/Grad Project) after the notebook's feature cell has written data/features/feature_table.csv.gz:
+Run from the repository root (my_work/Grad_Project) after the notebook's feature cell has written data/features/feature_table.csv.gz:
     python code/pipeline/gbm_random_search.py
 
 The predictors are read from that snapshot (every column except FOD_ID, the cross-validation group US_L3CODE

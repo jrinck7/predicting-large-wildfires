@@ -1,5 +1,5 @@
 """Large-fire history and burn history tested against the 32-predictor model (with road density).
-Run from the repository root (my_work/Grad Project) after burn_history_test.py and large_fire_history_test.py -> data/results/history_cv_results_32.csv
+Run from the repository root (my_work/Grad_Project) after burn_history_test.py and large_fire_history_test.py -> data/results/history_cv_results_32.csv
 """
 import glob
 import numpy as np, pandas as pd

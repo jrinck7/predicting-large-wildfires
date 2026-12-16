@@ -1,6 +1,6 @@
 """Figure 4 and the stand-alone prediction map, built in QGIS (run inside QGIS: Python console or MCP).
 
-    ROOT = r"C:\\...\\my_work\\Grad Project"     # project folder as seen from Windows
+    ROOT = "/home/jrinc/Courses/CSCI547/my_work/Grad_Project"     # project folder in Linux
     SCHEME = "log"                                # or "decile"; PRED_TAG optional (stand-alone surface)
     exec(open(ROOT + r"\\figures\\fig4_prediction_map_qgis.py", encoding="utf-8").read())
 
@@ -31,7 +31,7 @@ from qgis.core import (Qgis, QgsBilinearRasterResampler, QgsColorRampShader, Qgs
 from qgis.PyQt.QtCore import Qt
 from qgis.PyQt.QtGui import QColor, QFont, QPainter
 
-ROOT = globals().get("ROOT", r"C:\Users\jrinc\OneDrive\Desktop\CSCI547\my_work\Grad Project")
+ROOT = globals().get("ROOT", "/home/jrinc/Courses/CSCI547/my_work/Grad_Project")
 MAPS, FIGS = os.path.join(ROOT, "data", "maps"), os.path.join(ROOT, "figures")
 TAG = "adaptiveK160"                    # Figure 4, both panels: bandwidth chosen on the observed outcomes
 PRED_TAG = globals().get("PRED_TAG", "adaptiveK10")   # stand-alone map: chosen on the predictions themselves

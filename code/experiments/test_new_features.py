@@ -11,7 +11,7 @@ Test: tuned LightGBM (Appendix Table A1 settings, no retuning), five-fold cross-
 folds grouped by Level III ecoregion, PR-AUC (average precision). A group is kept only if it raises the mean
 and wins in at least 4 of 5 folds (same rule as the gridMET features). Test years are not touched.
 
-Run from the repository root (my_work/Grad Project):  python code/experiments/test_new_features.py [--rescore]
+Run from the repository root (my_work/Grad_Project):  python code/experiments/test_new_features.py [--rescore]
 Writes data/results/new_feature_cv_results.csv and data/experiments/new_features.csv.gz (FOD_ID + all candidate columns).
 """
 import glob

@@ -9,7 +9,7 @@ value is known at discovery. Perimeters are rasterized at 500 m in EPSG:5070 (qu
   BURN_FRAC_10Y    share of the 10.5 km x 10.5 km window around the ignition burned in the previous 10 years
 
 Scored like Appendix Table A2: tuned LightGBM, five-fold ecoregion-blocked CV on 1992-2014, PR-AUC.
-Run from the repository root (my_work/Grad Project):  python code/experiments/burn_history_test.py
+Run from the repository root (my_work/Grad_Project):  python code/experiments/burn_history_test.py
 """
 import numpy as np
 import pandas as pd

@@ -2,7 +2,7 @@
 A proxy for lightning busts and for competition for suppression resources (Abatzoglou et al., 2020, IJWF,
 simultaneous wildfire activity).
 
-Run from the repository root (my_work/Grad Project):  python code/experiments/concurrent_ignitions.py
+Run from the repository root (my_work/Grad_Project):  python code/experiments/concurrent_ignitions.py
 Input: $FIRE_DATA/fire_occurrence_7th_albers.gpkg (all 2,661,383 FPA FOD 7th-edition records, EPSG:5070)
 Output: data/experiments/concurrent_features.csv.gz with FOD_ID and
   CONC_NAT_25KM   natural ignitions within 25 km, discovered 2 days before through the discovery day

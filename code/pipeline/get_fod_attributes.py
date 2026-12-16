@@ -1,7 +1,7 @@
 """Download FPA FOD-Attributes (Pourmohamad et al., 2024, ESSD; Zenodo 10.5281/zenodo.8381129) and keep
 only the columns that are known at discovery, for the 319,148 cleaned natural ignitions.
 
-Run from the repository root (my_work/Grad Project):  python code/pipeline/get_fod_attributes.py
+Run from the repository root (my_work/Grad_Project):  python code/pipeline/get_fod_attributes.py
 Output: data/raw/fod_attributes/fod_attributes_selected.csv.gz (FOD_ID + candidate columns), 1992-2020 only
 (the dataset is built on FPA FOD 6th edition, which ends in 2020).
 

@@ -20,7 +20,7 @@ application approved, and ~/.netrc containing:
   machine urs.earthdata.nasa.gov login <username> password <password>
 (chmod 600 ~/.netrc). Needs netCDF4 (pip install netCDF4; not in environment.yml).
 
-Run from the repository root (my_work/Grad Project):  python code/experiments/nldas/nldas_direct.py 2012 [more years ...]   (or: all)
+Run from the repository root (my_work/Grad_Project):  python code/experiments/nldas/nldas_direct.py 2012 [more years ...]   (or: all)
 A year whose output file already exists is skipped.
 """
 import os

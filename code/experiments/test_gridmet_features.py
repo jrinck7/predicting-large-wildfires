@@ -9,7 +9,7 @@ Test: the tuned LightGBM model (fixed settings from Appendix Table A1), five-fol
 on 1992-2014 with folds grouped by Level III ecoregion, scored by PR-AUC (average precision).
 No retuning, so the gain is from the features alone. Test years (2015-2024) are not touched.
 
-Run from the repository root (my_work/Grad Project):  python code/experiments/test_gridmet_features.py
+Run from the repository root (my_work/Grad_Project):  python code/experiments/test_gridmet_features.py
 Writes data/experiments/gridmet_features.csv.gz (FOD_ID + new columns) for the notebook to join.
 """
 import glob

@@ -1,5 +1,5 @@
 """Add-one / drop-one evidence for the proposed FOD-Attributes predictors (stations, evacuation, terrain).
-Run from the repository root (my_work/Grad Project): python code/experiments/ablate_new_features.py  -> data/results/ablation_cv_results_v2.csv
+Run from the repository root (my_work/Grad_Project): python code/experiments/ablate_new_features.py  -> data/results/ablation_cv_results_v2.csv
 """
 import sys; sys.argv=["x"]
 src=open("code/experiments/test_new_features.py").read()

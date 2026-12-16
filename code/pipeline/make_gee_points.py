@@ -1,6 +1,6 @@
 """Write the 319,148 cleaned natural ignitions as a CSV to upload to Earth Engine as a table asset.
 
-Run from the repository root (my_work/Grad Project):  python code/pipeline/make_gee_points.py
+Run from the repository root (my_work/Grad_Project):  python code/pipeline/make_gee_points.py
 Output: data/features/fires_for_gee.csv  (FOD_ID, latitude, longitude, date, year)
 Then in the Earth Engine Code Editor: Assets > New > CSV file (.csv); Earth Engine detects
 the latitude / longitude columns. Name the asset fires_for_gee.

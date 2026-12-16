@@ -18,7 +18,7 @@ Columns (same names and definitions as the Earth Engine version):
   SLOPE_MEAN_1KM  mean slope within 1 km
 The 1 km neighborhood is every 30 m pixel whose center lies within 1,000 m of the fire.
 
-Run from the repository root (my_work/Grad Project):  python code/pipeline/landfire_terrain.py [TOPO_DIR]
+Run from the repository root (my_work/Grad_Project):  python code/pipeline/landfire_terrain.py [TOPO_DIR]
 Writes data/features/landfire_terrain.csv.gz, then compares it with the Earth Engine values in data/experiments/gee_srtm_terrain/
 (1992-2003, SRTM 30 m) as a check.
 """

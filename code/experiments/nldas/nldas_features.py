@@ -12,7 +12,7 @@ Features (prefix NL_ for NLDAS-2, E5_ for ERA5-Land; ERA5-Land has no CAPE):
   NL_WIND_MAX_12H, NL_CAPE_MAX_12H              the 12 hours before discovery
   NL_PR_24H                                     rain in the 24 hours before discovery (mm)
 
-Run from the repository root (my_work/Grad Project):  python code/experiments/nldas/nldas_features.py [--source nldas|era5land] [--cv]
+Run from the repository root (my_work/Grad_Project):  python code/experiments/nldas/nldas_features.py [--source nldas|era5land] [--cv]
 Reads data/experiments/gee_<source>/<source>_YYYY.csv (whatever years are downloaded) and data/features/feature_table.csv.gz.
 Writes data/<source>_features.csv.gz. Also checks NLDAS against gridMET on the previous local day.
 --cv: quick ecoregion-blocked CV on the training years present (base 27 numeric + 4 categorical predictors,

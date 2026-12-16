@@ -7,7 +7,7 @@ that touch a TIGER 2016 road.
 Test: tuned LightGBM (Table A1 settings, no retuning), five-fold CV with folds grouped by Level III ecoregion,
 PR-AUC (average precision). Keep rule (same as the other groups): mean gain and at least 4 of 5 folds up.
 
-Run from the repository root (my_work/Grad Project):  python code/experiments/test_roads.py
+Run from the repository root (my_work/Grad_Project):  python code/experiments/test_roads.py
 """
 import glob
 

@@ -13,7 +13,7 @@ Sets (tuned LightGBM, Table A1 settings, no retuning; five-fold CV grouped by Le
   D  add LANDFIRE on top of the base
 Keep rule (same as every other group): mean gain over A and at least 4 of 5 folds up.
 
-Run from the repository root (my_work/Grad Project):  python code/experiments/test_landfire_terrain.py
+Run from the repository root (my_work/Grad_Project):  python code/experiments/test_landfire_terrain.py
 Writes data/results/landfire_terrain_cv_results.csv.
 """
 import numpy as np

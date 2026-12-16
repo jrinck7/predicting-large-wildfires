@@ -12,7 +12,7 @@ FPA FOD starts in 1992, so 1992 fires have no history (left missing; 1993-2001 h
 
 Scored like Appendix Table A2 (tuned LightGBM, five-fold ecoregion-blocked CV on 1992-2014, PR-AUC), alone
 and together with the burn-history predictor (data/features/burn_history_features.csv.gz, code/experiments/burn_history_test.py).
-Run from the repository root (my_work/Grad Project):  python code/experiments/large_fire_history_test.py
+Run from the repository root (my_work/Grad_Project):  python code/experiments/large_fire_history_test.py
 """
 import os
 
